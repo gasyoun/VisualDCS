@@ -58,9 +58,41 @@ guessed. They are not part of the main grammar text.
   the HTML directly from disk falls back to Georgia — Cyrillic still renders
   correctly because the text is Unicode. Serve over HTTP to see Grammatica.
 
+## Font-encoded phonetic glyphs at CJK code points
+
+This is the one place where plain Unicode conversion was **not** enough.
+The corpus contains 4,236 characters in the U+3000–30FF range that are not
+CJK punctuation at all: Grammatica maps its long-consonant glyphs there.
+Rendering the TTF and checking the surrounding text identified four of them:
+
+| Source | Rendered glyph | Meaning | Unicode replacement |
+|---|---|---|---|
+| `U+3019` `〙` | Ш̄ | long ш (soft with `'` → `[ɕː]`) | `ш` + `U+0304` |
+| `U+3007` `〇` | Ж̄ | long ж | `ж` + `U+0304` |
+| `U+300E` `『` | Н̄ | long н (soft → `весе[н̄']ий`) | `н` + `U+0304` |
+| `U+3017` `〗` | Ц̄ | long ц (`о[ц̄]а`) | `ц` + `U+0304` |
+
+Applied by `normalize_phonetic_glyphs.py` (1,706 / 462 / 27 / 12 occurrences).
+
+By request, **all 71 code points are now mapped** by `map_all_font_glyphs.py`
+(4,778 further occurrences). The method is shape-faithful transcription from
+the actual TTF glyphs: letters with macron/acute/diaeresis become letter +
+combining mark; Greek letters become Greek; tone bars, arcs and slashes become
+spacing marks; superscript digits become digit + superscript. Every entry is
+recorded in `manifest.json → font_glyph_map` with a confidence label: `high`
+for unambiguous letters/digits, `medium` for tone marks and Greek letters in
+bibliographies whose scholarly reading is context-dependent. **Zero CJK-range
+characters remain** in `derived/text`. Medium-confidence entries are flagged
+for human review rather than presented as settled phonetics.
+
+Stress itself is recoverable separately: the source wraps each stressed vowel
+in `<span style="font-family: Times New Roman CyrAC">а</span>`; `recover_stress.py`
+appends `U+0301` to those vowels only, producing a parallel `derived/stress/`
+layer used by the HTML edition.
+
 ## Verdict
 
-Unicode conversion solved the encoding problem completely; the fonts are a
-presentation layer, not a prerequisite. Keep the WOFF2 files for fidelity,
-and keep the 5 ambiguous C1 code points as-is until a printed witness settles
-them.
+Unicode solves the *encoding* problem, but font-mapped glyphs need an explicit,
+evidence-backed mapping — done above. Keep the WOFF2 files for typographic
+fidelity only; the 5 ambiguous C1 code points stay as-is until a printed
+witness settles them.

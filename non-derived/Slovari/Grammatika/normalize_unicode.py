@@ -37,6 +37,14 @@ for row in m["page_index"]:
     row["sha256"] = hashlib.sha256(payload).hexdigest()
 m["page_chars"] = sum(r["chars"] for r in m["page_index"])
 
+# --- Stress layer: re-fetched from source after the first normalization ---
+for p in (ROOT / "derived" / "stress").glob("*.txt"):
+    text = p.read_text(encoding="utf-8")
+    n = text.count("\u0096")
+    if n:
+        p.write_text(text.replace("\u0096", "\u2013"), encoding="utf-8")
+        stats["text_endash"] += n
+
 # --- DOC conversion output ---
 fixes = [
     (r"ССС\ufffd", "СССР"),

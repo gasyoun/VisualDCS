@@ -4,6 +4,7 @@ html/** -text
 raw/** -text
 manifest.json -text
 toc.json -text
+stress.json -text
 *.rar binary
 *.doc binary
 *.ttf binary

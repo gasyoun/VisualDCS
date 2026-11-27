@@ -110,8 +110,16 @@ encoding was already solvable by Unicode — see
   en dashes decoded as `U+0096`, 693 BEL separators and 9 truncated letters,
   and recomputed all manifest hashes. Five ambiguous C1 characters remain
   deliberately unguessed.
+- All 71 font-encoded CJK code points are mapped to Unicode by
+  `map_all_font_glyphs.py` (4 evidenced long consonants first, then the full
+  set with per-entry confidence in `manifest.json → font_glyph_map`).
+  Zero CJK-range characters remain in the text.
+- Stress marks are recovered into a parallel `derived/stress/` layer by
+  `recover_stress.py`.
 - Chromium blocks `@font-face` from `file://`; serve over HTTP for exact
   typography. Local `file://` viewing still renders all Cyrillic correctly.
+- Each work folder also has `all.html` — a copy of the master index that works
+  in the in-app preview, which cannot follow `../` links.
 
 ## Regenerate
 

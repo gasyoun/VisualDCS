@@ -5,7 +5,7 @@
   "encoding": "utf-8 (site meta declares windows-1251; declaration is wrong)",
   "selector": "div.PlainText",
   "pages": 1790,
-  "page_chars": 40349995,
+  "page_chars": 40352275,
   "files": 3,
   "file_bytes": 5252834,
   "errors": 0,
@@ -399,8 +399,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=125",
       "title": "тексты",
       "path": "derived/text/p5311_a125_c08ad618.txt",
-      "chars": 16236,
-      "sha256": "bd9f5086be44ad7817e6f59a2484f770ffac2171d8d9cbba6ae7305a99281ca0"
+      "chars": 16237,
+      "sha256": "bb59bf1f0bd48bc04f7b3fa41b417281d6b253d1dec311631ec4869ce44f5d44"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=126",
@@ -637,15 +637,15 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=159",
       "title": "тексты",
       "path": "derived/text/p5311_a159_50b92927.txt",
-      "chars": 2956,
-      "sha256": "090544452de65dbbed9381a5ff96f8b14292252747b6cbd86c94d930c0b42515"
+      "chars": 2958,
+      "sha256": "bc2ae66e205ecfe1b726592b9f4cae00d9e64316481991321e6a9532750496d9"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=160",
       "title": "тексты",
       "path": "derived/text/p5311_a160_518dc50f.txt",
       "chars": 5717,
-      "sha256": "d53e24a705f902d0149e32228e8666103edb21b0a9cd8d0e6c9b1565f2ca9f34"
+      "sha256": "69a3c2aaff985dcb0a699c0c2d08e3debc4380da261915f85d5263dbe5a7c922"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=161",
@@ -798,8 +798,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=182",
       "title": "тексты",
       "path": "derived/text/p5311_a182_a1b6187b.txt",
-      "chars": 5841,
-      "sha256": "caf055ffbcbd1bf97153a36662e3097744cb9e2d0ae78e33e74fa643d7dff301"
+      "chars": 5842,
+      "sha256": "7b6f88c33d87fc14a02a300b6c52def068bc8e285cc9897f4d00445b76b111c7"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=183",
@@ -840,8 +840,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=188",
       "title": "тексты",
       "path": "derived/text/p5311_a188_21aa45e6.txt",
-      "chars": 1080,
-      "sha256": "8dd835f7e9068097201da99b0c7a0a144939d668b19e59fceac94216caac015e"
+      "chars": 1082,
+      "sha256": "808292ed45d6258351643fd5230a873b65f14100ff5ac3ee4f3b5dd9d0c5e513"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=189",
@@ -995,7 +995,7 @@
       "title": "тексты",
       "path": "derived/text/p5311_a212_4b183e69.txt",
       "chars": 6098,
-      "sha256": "61337fa81b94434c3021debd73303cf251365fe78ca65cf1f55cd0fb5463bf00"
+      "sha256": "4f72776810a197599d2c31e150ebbfe647707ad1f6ec264ec92e43c34086dbf5"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=213",
@@ -1155,8 +1155,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=235",
       "title": "тексты",
       "path": "derived/text/p5311_a235_3f0da23f.txt",
-      "chars": 35865,
-      "sha256": "906be7c09df7c69cd292eed4b9f2be502cfd83944f745d2cadb27f013fa60684"
+      "chars": 35871,
+      "sha256": "4f41dc5a0a7ab0825f3c1e2fb4c6710a34b0102d94fd0accfd08c8975bc64c6f"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=236",
@@ -1281,8 +1281,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=254",
       "title": "тексты",
       "path": "derived/text/p5311_a254_818d1510.txt",
-      "chars": 10415,
-      "sha256": "f068473b6a04fa6b78ee07f7d3f81a62d66c3cb596d8c604c5a9665b429aa6e1"
+      "chars": 10416,
+      "sha256": "7ffd2447c598edfa5a9082d2e3a0279b09f6517ac162c6a13d82c37bf7977434"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=255",
@@ -1491,8 +1491,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=284",
       "title": "тексты",
       "path": "derived/text/p5311_a284_9340705a.txt",
-      "chars": 128090,
-      "sha256": "b07ddfaca2810de637743db3b8f79fe61fe9ae77f79544318fde0b4c6950c3f9"
+      "chars": 128092,
+      "sha256": "f4c2a457202669a971a34921b6c94a5876cf35120dbc53ffb3865710e6cbaa71"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=285",
@@ -1555,7 +1555,7 @@
       "title": "тексты",
       "path": "derived/text/p5311_a292_99869bc0.txt",
       "chars": 4826,
-      "sha256": "c3c7149f424b9c05e6d68c186354f709e1429bfa2d87d7910583a9396e11ae36"
+      "sha256": "8b3aeab3bfe95e9c130d537de294ea5d6cbb9e28637fc265ad6ed152e4a38e13"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=293",
@@ -1729,22 +1729,22 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=315",
       "title": "тексты",
       "path": "derived/text/p5311_a315_2649e851.txt",
-      "chars": 32832,
-      "sha256": "100bb262b9379bd3f904d075c114f6cd3d92e409856805423f4222ece1dedeec"
+      "chars": 32836,
+      "sha256": "d2f203065b25978d065ebd5235753a2fdfe3c8b489cf7b657272a1ae9f76a456"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=316",
       "title": "тексты",
       "path": "derived/text/p5311_a316_3e853b32.txt",
-      "chars": 22225,
-      "sha256": "20566a48059016f9409b83cae15aade25e760e3ca0be8d45ef55c82c23b44d67"
+      "chars": 22228,
+      "sha256": "a98eec24904205b9fd6b47073b100ca77c53d3e935ed9d9711496383e6a2f638"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=317",
       "title": "тексты",
       "path": "derived/text/p5311_a317_1011e804.txt",
       "chars": 3683,
-      "sha256": "9734ba1279589fcc297978763b93713b7c7a5a032e3027831e8b18cf6bb5f535"
+      "sha256": "bbaa9fa9e533f7fa45669011db5b1f8e957efc72d70c2b041dba170c1bbe5ea9"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=318",
@@ -1764,8 +1764,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=32",
       "title": "тексты",
       "path": "derived/text/p5311_a32_53ce21b1.txt",
-      "chars": 52319,
-      "sha256": "455ab647d60749a7dedbbe4f8c3bfdb00394437a13fbe1150d12c53e6211b4af"
+      "chars": 52323,
+      "sha256": "3ec11e17120b2ec34a2e84ba4086343b2df46c3c08bc2c8236da9fd059e6e24c"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=320",
@@ -1890,8 +1890,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=336",
       "title": "тексты",
       "path": "derived/text/p5311_a336_48f369de.txt",
-      "chars": 555,
-      "sha256": "3df0ea139cdebc4289bc6cf17041616a9915f04f9f9da44038895a2e50256e26"
+      "chars": 559,
+      "sha256": "2fbf011a36bcf00592fec2b5a0c1a0b6162a8331bc6ba151ac85a0c45e66719c"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=337",
@@ -1904,8 +1904,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=338",
       "title": "тексты",
       "path": "derived/text/p5311_a338_e1a541d4.txt",
-      "chars": 2674,
-      "sha256": "447753f72348b7b46315fa35249f5cb408eff9c7b702e06660da8a90f9f8ffff"
+      "chars": 2679,
+      "sha256": "c97ccd2e15ccdde43ebb510dafa2399476ac82457c35c76e34e511707ad6c842"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=339",
@@ -2513,8 +2513,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=417",
       "title": "тексты",
       "path": "derived/text/p5311_a417_fc3c721d.txt",
-      "chars": 24248,
-      "sha256": "378aba57094a1450f63693782b315d692d2fc80d3f27068aefd7e21069d8cbff"
+      "chars": 24254,
+      "sha256": "2257b30f3dc0227c1ed8463ba6b465320f9b36fa93d4e612143a91b608bad7f4"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=418",
@@ -2675,7 +2675,7 @@
       "title": "тексты",
       "path": "derived/text/p5311_a438_fe8b7cff.txt",
       "chars": 8029,
-      "sha256": "98bbf53bb1f432bb4a5dd9ad679cac8b23dbe83b09821469faf9893e0e330143"
+      "sha256": "3d85064fd59aff4706f376dd78672ed7cfafe607ada0879a7b7c754020a14797"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=439",
@@ -2871,14 +2871,14 @@
       "title": "тексты",
       "path": "derived/text/p5311_a463_70e119aa.txt",
       "chars": 936,
-      "sha256": "69c19f0169d24333e042ccab15d4c3926c94bafbd91cf767d39913ec995dbe41"
+      "sha256": "d5976bfce70baf396fd24c317c5a5cd2c4cd91bcb24beff2de5521c489fa2d1a"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=464",
       "title": "тексты",
       "path": "derived/text/p5311_a464_0d110c8b.txt",
-      "chars": 13011,
-      "sha256": "acf6afa72b87aef53e4c6eba3d38960881132c46437f99a014a2afd86d91c017"
+      "chars": 13019,
+      "sha256": "3707caea7eb92670b3671e92c7c5c91388dcff93084416f000152a824d83664a"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=465",
@@ -2933,8 +2933,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=471",
       "title": "тексты",
       "path": "derived/text/p5311_a471_342ff2a0.txt",
-      "chars": 7395,
-      "sha256": "cd0e92a1fb61093e24b16fe9c8d888de7d6a61667dec1fc81f3add9d5d6616ea"
+      "chars": 7398,
+      "sha256": "66408e1772c7ed03bfc0e81038e2307da20447188a98c7a1d811c496bd5b0140"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=472",
@@ -2947,8 +2947,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=473",
       "title": "тексты",
       "path": "derived/text/p5311_a473_8198409d.txt",
-      "chars": 7326,
-      "sha256": "83895df60ad69b5a21e0e0136669de08eccf87ed32d6d81fd42e5425fdca37ef"
+      "chars": 7333,
+      "sha256": "f9e4465eda761bfb449cdceb091f1451ffbe18be2aa5339afb87b23962c79bd2"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=474",
@@ -2996,8 +2996,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=480",
       "title": "тексты",
       "path": "derived/text/p5311_a480_3893181b.txt",
-      "chars": 32514,
-      "sha256": "8beab436bfa2ba810ab2d84f15badfdf0ed82d8b8528752f13594f9d2456468c"
+      "chars": 32516,
+      "sha256": "8be1cea24d6a1f2b4dc0adb0464a20432513d6682bb0052594bde64c574064b4"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=481",
@@ -3010,15 +3010,15 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=482",
       "title": "тексты",
       "path": "derived/text/p5311_a482_1361e0d9.txt",
-      "chars": 2671,
-      "sha256": "dcdfcc903208de2dc3cd5de374ca5f545f797cab5ea0098ff3615fe38c1ed09d"
+      "chars": 2672,
+      "sha256": "4b118883aaeba0f944a3aa891b658eeec341fa5c8f7cfae3d0b8a65ab4993556"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=483",
       "title": "тексты",
       "path": "derived/text/p5311_a483_91240626.txt",
-      "chars": 6420,
-      "sha256": "99476001a9e22617f019420c3c45f5c20549178116ee06bdb4945bb0160dae12"
+      "chars": 6422,
+      "sha256": "7ee0daac8cd334fd43a27cd2a4ee185710d00a86510ea9c096b9926d12446aa6"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=484",
@@ -3262,8 +3262,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=515",
       "title": "тексты",
       "path": "derived/text/p5311_a515_53a3668f.txt",
-      "chars": 3661,
-      "sha256": "a52ce73873094a087d748f936dfa69206f3c3531b3cb9cc32d3375db14c266fd"
+      "chars": 3663,
+      "sha256": "4e961f91c981a8cbba09a0c8a13502c3bf68aeff0deeae184b020037d2afb6b2"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=516",
@@ -3276,8 +3276,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=517",
       "title": "тексты",
       "path": "derived/text/p5311_a517_b4a7048a.txt",
-      "chars": 125857,
-      "sha256": "d604435e50d1f2db436bd8430e301522edf209db916752131f72713ef9bd14cc"
+      "chars": 125860,
+      "sha256": "3a692c743f03ac2872d6fda19682605c230b9b92c505bcd66312816a673774bf"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=518",
@@ -3325,8 +3325,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=523",
       "title": "тексты",
       "path": "derived/text/p5311_a523_ee293ea8.txt",
-      "chars": 5445,
-      "sha256": "3e64fe06b6e7a20aac9a594bc2bafd09efe3137c1566fb2a792b5c200e05e057"
+      "chars": 5447,
+      "sha256": "b3504baacaaf2a8b3a3282716afb88472b01d1272a22bdcebb5aeb95797ad9d7"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=524",
@@ -3507,8 +3507,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=547",
       "title": "тексты",
       "path": "derived/text/p5311_a547_414bc760.txt",
-      "chars": 7788,
-      "sha256": "800d2c641a05a631cd5e9a38223ebceb6cfc9b529bbcfd78fda1a26443792333"
+      "chars": 7789,
+      "sha256": "ffc80c59a81be685bf0e179ddac8e6c7b7aba3d20066147ac630262c814b42de"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=548",
@@ -3521,8 +3521,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=549",
       "title": "тексты",
       "path": "derived/text/p5311_a549_8f2a0110.txt",
-      "chars": 3329,
-      "sha256": "46f6d50671c29c1cf7674feaeb554ef0958df6c4c1e51fbb68ab8a363e36ab43"
+      "chars": 3330,
+      "sha256": "d1839618c79c640c5f605db0eeca6b5738e2c16a39a58401d6e677c5ce21ebdc"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=55",
@@ -3787,8 +3787,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=583",
       "title": "тексты",
       "path": "derived/text/p5311_a583_ef904afd.txt",
-      "chars": 2402,
-      "sha256": "6f78fbf61ae891f872a3ea5484180c1477f73773d49187797940423cdde21dee"
+      "chars": 2403,
+      "sha256": "05df1fff1ed4fa99d501918a16ef4d2cedd0b018f9b3bfa43dd7fd521a9dbaf2"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=584",
@@ -3997,8 +3997,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=611",
       "title": "тексты",
       "path": "derived/text/p5311_a611_a17ca2cb.txt",
-      "chars": 7413,
-      "sha256": "06d7647c633d5a66ffd9e2620aba240fc0c0dead08d29be7dd1ac42d5e927b36"
+      "chars": 7414,
+      "sha256": "876262d5fca56073d4239e75797468ed102a08b6b803f13cc99b910fd9bc9387"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=612",
@@ -4032,8 +4032,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=616",
       "title": "тексты",
       "path": "derived/text/p5311_a616_1f9d9ff2.txt",
-      "chars": 11454,
-      "sha256": "1de075316b244cd121cd2cc515fe2a4b223420ea37d89933acd288edbd10c7db"
+      "chars": 11458,
+      "sha256": "a658e09c06f1c54161a64e4e80f8e17471b61f510a696d289734fbdffd8af739"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=617",
@@ -4053,8 +4053,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=619",
       "title": "тексты",
       "path": "derived/text/p5311_a619_aeb0d3ac.txt",
-      "chars": 7519,
-      "sha256": "a83140d247554a3bc8a06a4a455f6e132bcafeb05a7b190d8048a064908bca3c"
+      "chars": 7520,
+      "sha256": "7ef0049ca7bb017ca8a19981e666f2ffa933092d8cf852630190e70edca30eb5"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=62",
@@ -4110,7 +4110,7 @@
       "title": "тексты",
       "path": "derived/text/p5311_a626_b3007b27.txt",
       "chars": 2208,
-      "sha256": "b1370b397ffc1dd47f615c1b37b309d37346a9774eb6889db416b0364233874a"
+      "sha256": "8154fc63b09b73bb54e192118fd0186cc30e6cf3649074163b954fe6cec834e3"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=627",
@@ -4403,8 +4403,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=665",
       "title": "тексты",
       "path": "derived/text/p5311_a665_b23112b1.txt",
-      "chars": 21627,
-      "sha256": "b034f5057382e900a091be7c82ed251623696102ea8fbff2f6d13138cabfc59e"
+      "chars": 21634,
+      "sha256": "48cc3258f9d427a086c5b9fe4cc3b2284fbb3e159f8cdf708e73d9fde6808752"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=666",
@@ -4949,8 +4949,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=736",
       "title": "тексты",
       "path": "derived/text/p5311_a736_29667356.txt",
-      "chars": 1244,
-      "sha256": "5ed1b1e0b8e35670431d73da61a0bbfbb090eb2f8b56b816814b774da4f3f21c"
+      "chars": 1245,
+      "sha256": "1cc710569ef8b6e06638897adcc2373e9a0d7b6883a7b5fcf141207d71a58ffe"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=737",
@@ -4999,7 +4999,7 @@
       "title": "тексты",
       "path": "derived/text/p5311_a742_b1c6fc54.txt",
       "chars": 4015,
-      "sha256": "d6e085a6eb9bbc35477126f519e1c6538714acb0daf45b475448f947d5244c46"
+      "sha256": "ace5c9a0e80ee385904db42ad971f71d2a008964ccb092253bca2d180915ebf1"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=743",
@@ -5026,8 +5026,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=746",
       "title": "тексты",
       "path": "derived/text/p5311_a746_686f4d2f.txt",
-      "chars": 15767,
-      "sha256": "b802d3468b9f40f47d65058a25482e3dabd5d0ac59855500684eff96654190dc"
+      "chars": 15770,
+      "sha256": "2cb8e775a351592c85264e5d49074cfef2ff3649422c8d60d8c3a04f0de04be2"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=747",
@@ -5096,8 +5096,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=755",
       "title": "тексты",
       "path": "derived/text/p5311_a755_341283ab.txt",
-      "chars": 15633,
-      "sha256": "c835c97322f9ac765a1989eee4d23b14a1df958755f3e5043d0e5f6c9ee74259"
+      "chars": 15634,
+      "sha256": "8ca8ae457e1fc89fe1dbade0fd0ed6246745baa37bb1a28b81da5294b0e70c9f"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=756",
@@ -5138,8 +5138,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=760",
       "title": "тексты",
       "path": "derived/text/p5311_a760_3a1b535f.txt",
-      "chars": 13761,
-      "sha256": "f9c3be5f93fff616df77cf569de497d978924dc90cb259d8a275ee6d3aefbe49"
+      "chars": 13762,
+      "sha256": "de83d0d51eb61f003059f506c6e7d06caf58d9ad996b20b4efd6f636723233c0"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=761",
@@ -5299,8 +5299,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=781",
       "title": "тексты",
       "path": "derived/text/p5311_a781_c22cc119.txt",
-      "chars": 23992,
-      "sha256": "35ab66481e66c0e21585279763ec70934dfb7fb2f09e27192a54f3c05a3cf6d3"
+      "chars": 23994,
+      "sha256": "f7235ed230f36b68526a8019a7797809345e3122501bad92162140bac8f77bf8"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=782",
@@ -5418,8 +5418,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=798",
       "title": "тексты",
       "path": "derived/text/p5311_a798_60ac6e69.txt",
-      "chars": 1938,
-      "sha256": "4017cf5ebea80cd500a7722d6c990591a1f1b9429d06bd02ace0d91ac7b50d1c"
+      "chars": 1942,
+      "sha256": "4122a33f4b33e1b1c86b4afab8db87238a7e08e8bc1e076f02955d7d94b3e4e1"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=799",
@@ -5978,8 +5978,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=89",
       "title": "тексты",
       "path": "derived/text/p5311_a89_6b3e91be.txt",
-      "chars": 21208,
-      "sha256": "ca20978c499333e6f04fd12136a6283e5f7fed19b10946e6af60a14d2396bd0d"
+      "chars": 21210,
+      "sha256": "03cc9bc46a60b00e5d332e916c5fd3c63baf1bbcef897c62e4c823befc4a5b3c"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5311&0a0=90",
@@ -6055,8 +6055,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5312&0a0=1711#1",
       "title": "тексты",
       "path": "derived/text/p5312_a1711_ad7a1327.txt",
-      "chars": 85343,
-      "sha256": "4c50f661054210dc7aa5976d6b24007ac5dc20bfc7c697a491ed26a6765d9a7f"
+      "chars": 85359,
+      "sha256": "fa0a0acde00c665d6b491ce88a4fdd6a767ddda2f2fe00b4ce505a02122fd158"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5312&0a0=1712#145",
@@ -6076,8 +6076,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5312&0a0=1714#216",
       "title": "тексты",
       "path": "derived/text/p5312_a1714_0d8e959e.txt",
-      "chars": 86419,
-      "sha256": "cde0061631f5d9a398c8e22eb4ce634cb4b2b41fed6ccc620fb2ca98d054abba"
+      "chars": 86421,
+      "sha256": "acdb84015e5966b5dbba75f04339d2a666bab7349d8d3e21c1c67a2d423315f8"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5312&0a0=1715#245",
@@ -6090,8 +6090,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5312&0a0=1716#266",
       "title": "тексты",
       "path": "derived/text/p5312_a1716_edfccd71.txt",
-      "chars": 179075,
-      "sha256": "ed61cd68d3430db39f089ae6013e2863ab49818c2d852014eb417b2ca5016354"
+      "chars": 179090,
+      "sha256": "d4da6f2af2e4ba805868fe7580ce99954c4d126d6c6b52b010ef34e5ab9679dc"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5312&0a0=1717#27",
@@ -6146,8 +6146,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5312&0a0=1724#82",
       "title": "тексты",
       "path": "derived/text/p5312_a1724_4c8430a7.txt",
-      "chars": 154719,
-      "sha256": "c7e9ab9908eceeeb5e467d0800fcc1b96e9508668dfd640b23027b3889c3b935"
+      "chars": 154722,
+      "sha256": "a6733135afc0a3d4f849fdbdf6b7bb0f866e9a4660aaca709022b70218b0fb46"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5312&0a0=1725",
@@ -6181,8 +6181,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1729#1",
       "title": "тексты",
       "path": "derived/text/p5315_a1729_4c026674.txt",
-      "chars": 60880,
-      "sha256": "8d717250881e23637818556731379a6aca39817388decdde6b87005be8614793"
+      "chars": 61067,
+      "sha256": "1f0ec5a9f97c0411c92d6a5cddc5ca3c61b216aa56499bd9f4353f82bef4bbfc"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1730#1038",
@@ -6202,22 +6202,22 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1732#1074",
       "title": "тексты",
       "path": "derived/text/p5315_a1732_1f317f18.txt",
-      "chars": 43658,
-      "sha256": "ca6e07884d1f2566eed1aa6e3c5293dd739fc8abdc0e696eb6acc9ea8018e5a5"
+      "chars": 43659,
+      "sha256": "cf7d9e8265acab8f243a7f22b749629387bcb052de5541847aeb3357141255c6"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1733#1084",
       "title": "тексты",
       "path": "derived/text/p5315_a1733_cf16f11d.txt",
-      "chars": 54444,
-      "sha256": "04a4a5aa31fdba985a7bbe05ad9755e4b2979c7718d872011c1c0f08d68f0ec4"
+      "chars": 54458,
+      "sha256": "1ccd46f643ecc3e1f01a9fc72dea59b4b5265ebac9974e19dafa22ec4da7ee6a"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1734#1107",
       "title": "тексты",
       "path": "derived/text/p5315_a1734_b1f017a0.txt",
-      "chars": 44899,
-      "sha256": "2a168f62d2d3b8d6df311a5d7ebcc17e0ae0acc8858b6f5e90c50cb3d74d6d6f"
+      "chars": 44903,
+      "sha256": "0051f68646713d5ced91a0b493dfaa1bdb872463365d373ad0f555c71016398a"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1735#1116",
@@ -6244,8 +6244,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1738#116",
       "title": "тексты",
       "path": "derived/text/p5315_a1738_205d947b.txt",
-      "chars": 93178,
-      "sha256": "c1670e2c9bd0e062a8febbc05e89afd9b940b844c7d9cb40af6c7b54f4b40794"
+      "chars": 93302,
+      "sha256": "806ec1f7a4b19adb775ebb3450a6e97b98019b67c970ecfb451603ba0e33e9c4"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1739#1184",
@@ -6300,22 +6300,22 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1746#1340",
       "title": "тексты",
       "path": "derived/text/p5315_a1746_b83770e9.txt",
-      "chars": 53475,
-      "sha256": "d56307a17246618958029d2575a201bb53663f451295938489fce9f1b0775932"
+      "chars": 53477,
+      "sha256": "f642760821000c5782954028ff48356968cb69ad6bb35b24a730032a627dec13"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1747#1351",
       "title": "тексты",
       "path": "derived/text/p5315_a1747_3a6d5070.txt",
-      "chars": 45061,
-      "sha256": "5c206384c450aea62e7ebd7475b72478a7e959f4b8fd463698202d0300290b63"
+      "chars": 45064,
+      "sha256": "ae6fe2a43b2a6f24370089da071ffb39021b3d6e275824676568158e451c170c"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1748#148",
       "title": "тексты",
       "path": "derived/text/p5315_a1748_0bdf01bb.txt",
-      "chars": 39405,
-      "sha256": "044574ab33c4a76103b374573e0f480c868925620a9b8708163a37bc8099fce1"
+      "chars": 39415,
+      "sha256": "24ca20d6c806cadbe8236ab77c037949138ba9426622cba3762d79fef72383ee"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1749#1381",
@@ -6377,29 +6377,29 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1757#154",
       "title": "тексты",
       "path": "derived/text/p5315_a1757_a2d4edda.txt",
-      "chars": 43542,
-      "sha256": "1c14eff7ef26f247246e57044e2709131ff9326b4bbf01d809681aa5d924f62c"
+      "chars": 43590,
+      "sha256": "a592c66de2f11196958b0e59cce1b90ce4ad2a21f20e05cdd54db7290843d2ce"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1758#1575",
       "title": "тексты",
       "path": "derived/text/p5315_a1758_1ad6c27f.txt",
-      "chars": 52382,
-      "sha256": "51a6dc5d10f410ccb815882b836514b2b9c44dcb97c4afc7299a537013288a47"
+      "chars": 52391,
+      "sha256": "1dc0687ef8eef96473cdf4ddffc606b7cb04ddb7675a9c8603d980d2f0a167c7"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1759#1594",
       "title": "тексты",
       "path": "derived/text/p5315_a1759_b7a6808b.txt",
-      "chars": 48328,
-      "sha256": "b6afd6187017e19fe4a240f931a9c03babd9c3856895d6a264fb23b76da54008"
+      "chars": 48337,
+      "sha256": "7d2a5a6a1e1dcc9534df6f29e4f5d780ef0d3fbd3005e1176c25dbdd338689a8"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1760#1596",
       "title": "тексты",
       "path": "derived/text/p5315_a1760_91938b1c.txt",
-      "chars": 30096,
-      "sha256": "f9d38e9e96c717cc3b9ab8abc47faa3cbaffd795801a82203bce2f58f08546fc"
+      "chars": 30163,
+      "sha256": "2c0c68880e58da3a735d1c7a22675dfd91f68b21cec4dc56971be5a41adbc3c9"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1761#1607",
@@ -6440,8 +6440,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1767#187",
       "title": "тексты",
       "path": "derived/text/p5315_a1767_27db332d.txt",
-      "chars": 42776,
-      "sha256": "df01d8dfafe2efa20b78f828433116febd0906185e9545418dc37b9f97fe7efc"
+      "chars": 42777,
+      "sha256": "da8a949f70233d9a81eb7d4652f3724253dfe748ca458bd8b485b55b8de3f054"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1768#1724",
@@ -6510,8 +6510,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1789#230",
       "title": "тексты",
       "path": "derived/text/p5315_a1789_becf39ad.txt",
-      "chars": 69804,
-      "sha256": "6fdcb51e73eed04d894a933a832c6adb26d23de9ca238cb40242a0f2dd90c14b"
+      "chars": 69817,
+      "sha256": "d8fe1f49bd8117a64688acfc020845c5571b41ec69ff6094e9eb93d79670f33a"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1792#2151",
@@ -6552,8 +6552,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1811#261",
       "title": "тексты",
       "path": "derived/text/p5315_a1811_527b92fa.txt",
-      "chars": 42003,
-      "sha256": "8ff792903eabdbf5dfc8aa372071a4f6c192f02be0bd292e85fdc550f23324b4"
+      "chars": 42011,
+      "sha256": "73abe853c701449f568002116435542d20e2301439352d11b50612c03279be7c"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1817#2689",
@@ -6566,8 +6566,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1825#320",
       "title": "тексты",
       "path": "derived/text/p5315_a1825_21cd38f1.txt",
-      "chars": 78447,
-      "sha256": "d26934191dd858cfe2478ae47ffa7c6d0be20399643003ae5f7ab5ec63a8170f"
+      "chars": 78453,
+      "sha256": "114a6e556c3fead401965789a124a5e4ef907376872eafdd0f1b3e4ebb68f4c3"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1826#2883",
@@ -6587,50 +6587,50 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1840#336",
       "title": "тексты",
       "path": "derived/text/p5315_a1840_2e5e63ae.txt",
-      "chars": 77207,
-      "sha256": "9a5b0be935da6cea0146af5afb1f4df3ad9f420cf77a18a4d23097b6e8e48058"
+      "chars": 77217,
+      "sha256": "2e88e3f68daa165a67e969aa0186a1b4e48b69a56274298e916d6c2a45be386d"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1841#33",
       "title": "тексты",
       "path": "derived/text/p5315_a1841_f16982b9.txt",
-      "chars": 66003,
-      "sha256": "94cd76739203f43b3c231a7c37ea57062ab961eac658eba83643dc6611dc1de5"
+      "chars": 66301,
+      "sha256": "e1a3adc13cb75e34f50250b3c1388ddaa2d38e72912d2f98dc57fae28b79df37"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1842#397",
       "title": "тексты",
       "path": "derived/text/p5315_a1842_912f5a54.txt",
-      "chars": 74288,
-      "sha256": "38465d54ab60acf20c9bb22a8cf4ba81830e753cdc76f4b200546c34809e4fa0"
+      "chars": 74291,
+      "sha256": "fc239b29e03148edf2ef3b38ca7f3dcfeff053d6c7ececa2f0eddc6e217ce5c6"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1843#501",
       "title": "тексты",
       "path": "derived/text/p5315_a1843_38fb405c.txt",
-      "chars": 71719,
-      "sha256": "1631a2d02a3b71c03e5c16f63724709fff8707be9eecc2bbc476fa4af0a17df4"
+      "chars": 71728,
+      "sha256": "a3174751a7ea50d437667b55b34746a70158437b8fc92ebaa267ebd1aab9feee"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1844#504",
       "title": "тексты",
       "path": "derived/text/p5315_a1844_cea3c67a.txt",
-      "chars": 45736,
-      "sha256": "2f4a6cd2970b8a8e82200ef810b52549864f45c6132e15582a7f7f2bc3feacb1"
+      "chars": 45740,
+      "sha256": "b2be72c6cbde0e8d36d8b9b33793983538ad7278fb1850c5e8bcbeabdd8e15fe"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1845#586",
       "title": "тексты",
       "path": "derived/text/p5315_a1845_16380d80.txt",
-      "chars": 59860,
-      "sha256": "f45e7a5724c16b15143261778a0fa6187c2ed743c7598bf19b9c85f3f865a826"
+      "chars": 59863,
+      "sha256": "8b02d6b4bd29a2ffe2f6e8b6c670db1f0ef8f3a73279dba829e13ba7ce791b6b"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1846#58",
       "title": "тексты",
       "path": "derived/text/p5315_a1846_a246af97.txt",
-      "chars": 60768,
-      "sha256": "6e0524d3fa52b9f9667e7292edb140f72eb1b8052ddf494186e015d745bb0493"
+      "chars": 60865,
+      "sha256": "71adb874065ca6f2066aedb7feb73e170f69054878ccb7e40bfb09e6017ee179"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1847#588",
@@ -6643,15 +6643,15 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1848#638",
       "title": "тексты",
       "path": "derived/text/p5315_a1848_589265da.txt",
-      "chars": 98924,
-      "sha256": "23d2d588d28ad802e9b6b1e41460d449442f0d6adffee55a724fb3b7c9a0f2ff"
+      "chars": 98926,
+      "sha256": "3d6cbdee3c1e63b6bbcd6ce2e14e1f0129a2abc334a00e982e8f3506d37af71f"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1849#661",
       "title": "тексты",
       "path": "derived/text/p5315_a1849_bff3be31.txt",
-      "chars": 63764,
-      "sha256": "f78245d8ec17a9432610299a09dc011837c850979d593e91e0d764d919f2c57f"
+      "chars": 63775,
+      "sha256": "33ccc26bf1c3cd59b2c865340b7e6dc1d7001fda260be371483ad70f4e4e5c79"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1850#720",
@@ -6664,36 +6664,36 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1851#759",
       "title": "тексты",
       "path": "derived/text/p5315_a1851_179082c5.txt",
-      "chars": 43059,
-      "sha256": "1f2cda4a6114110ac45b6ba4b4e7119dceb75cb6ad1590ad6818862f4cd62fc2"
+      "chars": 43060,
+      "sha256": "af8314e5ad6e7ff108dcf21330231811fc692f912641a6cbf12341b8c0231dbc"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1852#775",
       "title": "тексты",
       "path": "derived/text/p5315_a1852_84e8864b.txt",
-      "chars": 51418,
-      "sha256": "c03f83ff446a8c49d1199a5c2f24508ccf805f5950cf6482d4de10e42d1d4468"
+      "chars": 51420,
+      "sha256": "9c55d5d6a32f6fe0703c449e79915e1c20d8d01a0368bcb2e883fc8a8afe173e"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1853#115",
       "title": "тексты",
       "path": "derived/text/p5315_a1853_83ce5159.txt",
-      "chars": 59511,
-      "sha256": "c1070b77182dcec37adfb3ee821af949684381a15d9653b3cf95f98bf062bf4f"
+      "chars": 59577,
+      "sha256": "f5360bec778071c0eb122b0db548e5274189335aa772ddd94acbbbd086ccc3b1"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1854#793",
       "title": "тексты",
       "path": "derived/text/p5315_a1854_96bd1c39.txt",
-      "chars": 66166,
-      "sha256": "0d019b89915899f5a2d6fc7faaebe9951fd58fe14e47551df94bab6c387b4143"
+      "chars": 66167,
+      "sha256": "1f5e89188b366399304f88fa07f34628c451de9a9664d0d7fe7be4fbbdd88302"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1855#842",
       "title": "тексты",
       "path": "derived/text/p5315_a1855_24e7b216.txt",
-      "chars": 34842,
-      "sha256": "9b0e9907e60e5809b9bf7e5486d1db4db273753ceebcf940b87cc7edb7edc5fa"
+      "chars": 34851,
+      "sha256": "b15f5c689ef0abbbd1f066ebb7ac44e5436ebbc207145ff5996db8055437968c"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1856#876",
@@ -6706,8 +6706,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1857#930",
       "title": "тексты",
       "path": "derived/text/p5315_a1857_10671274.txt",
-      "chars": 46514,
-      "sha256": "2682158c51ce82758ffcd998f65c6c5e3648ffa226ded4284fa9e589fb6b3e01"
+      "chars": 46515,
+      "sha256": "5abe345689b6abbd4430d6d64c69c296d1b4ac6bd83487cb1569c4580a569131"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1858#959",
@@ -6720,8 +6720,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1859#982",
       "title": "тексты",
       "path": "derived/text/p5315_a1859_dd1092ca.txt",
-      "chars": 58274,
-      "sha256": "ba0556e06193b2df5bde15c5bf4a87178ec0a016d3830131cd771135c1c12429"
+      "chars": 58275,
+      "sha256": "758202d2aa65714606373029ec0b89960ecb3dbdd0900e8cf9eddc2aaf1542b5"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5315&0a0=1863",
@@ -7175,8 +7175,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5322&0a0=2341#001",
       "title": "тексты",
       "path": "derived/text/p5322_a2341_e68e2a13.txt",
-      "chars": 61903,
-      "sha256": "41b508ffe6c7cfc547cc815e98e216cf372253636f7656096c7c395346e10665"
+      "chars": 61904,
+      "sha256": "23b92bc1bca56649b791bd270513978bfa7e1afeea64e6501a0deae26b6b874b"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5322&0a0=2342#52",
@@ -7266,8 +7266,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5322&0a0=2354",
       "title": "тексты",
       "path": "derived/text/p5322_a2354_8da851ed.txt",
-      "chars": 44967,
-      "sha256": "b9d69091b44a7a9bc83fb72ebfa24940f1f142124779acddaf357a177ed1cd5f"
+      "chars": 44969,
+      "sha256": "71a5117636f17e4e33abc7d10582b35b9dcbdcd34a00e5e6d35a80972134ddf0"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5322&0a0=2355",
@@ -7309,7 +7309,7 @@
       "title": "тексты",
       "path": "derived/text/p5322_a2360_e6c48b3a.txt",
       "chars": 60333,
-      "sha256": "18e65164382531040a18b2ee11f30c220d9d6a6b20c994ba66dd08b272866489"
+      "sha256": "269803cc30d7e0a5cf05f8abd1c8ae78642109fa672b5044bd93df632eb43642"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5323",
@@ -8526,8 +8526,8 @@
       "url": "http://slovari.ru/default.aspx?s=0&p=5335&0a0=2470",
       "title": "тексты",
       "path": "derived/text/p5335_a2470_a22029ba.txt",
-      "chars": 65965,
-      "sha256": "c4fece88e580a380ad74e607946e0abbe987fd2b045bacaff9743bdf968efd54"
+      "chars": 65966,
+      "sha256": "ec2876b8a24a1d1f4cbc71f4efb6b7eed2ebfc267965d88e23d32fe04be8fb83"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5335&0a0=2471",
@@ -8590,14 +8590,14 @@
       "title": "тексты",
       "path": "derived/text/p5335_a2479_499fcaee.txt",
       "chars": 22450,
-      "sha256": "0b823a129718065a93628d142bfb052fc4bbf1290022584a2edd54225ea52af3"
+      "sha256": "35297e44842b86e8becbd555c36e1cb54f416205122f4758d063c82b86c6b7e9"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5335&0a0=2480",
       "title": "тексты",
       "path": "derived/text/p5335_a2480_c21a476e.txt",
-      "chars": 27449,
-      "sha256": "260d9a1ba3018e60cb69a4dd96ccb05836ba2b3c76f6fabfa3ce332379bafecb"
+      "chars": 27450,
+      "sha256": "a6ede73281de5308eb720fd51ab3a9d0d1bec1db7fbfd72e6647afb377d2723d"
     },
     {
       "url": "http://slovari.ru/default.aspx?s=0&p=5335&0a0=2481",
@@ -9065,8 +9065,8 @@
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=125#snoska51",
       "title": "тексты",
       "path": "derived/text/p5311_a125_f2f3bb74.txt",
-      "chars": 16236,
-      "sha256": "bd9f5086be44ad7817e6f59a2484f770ffac2171d8d9cbba6ae7305a99281ca0"
+      "chars": 16237,
+      "sha256": "bb59bf1f0bd48bc04f7b3fa41b417281d6b253d1dec311631ec4869ce44f5d44"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=126#snoska52",
@@ -9142,15 +9142,15 @@
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=159#snoska61",
       "title": "тексты",
       "path": "derived/text/p5311_a159_2d0b64bb.txt",
-      "chars": 2956,
-      "sha256": "090544452de65dbbed9381a5ff96f8b14292252747b6cbd86c94d930c0b42515"
+      "chars": 2958,
+      "sha256": "bc2ae66e205ecfe1b726592b9f4cae00d9e64316481991321e6a9532750496d9"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=160#snoska62",
       "title": "тексты",
       "path": "derived/text/p5311_a160_04c9b5b7.txt",
       "chars": 5717,
-      "sha256": "d53e24a705f902d0149e32228e8666103edb21b0a9cd8d0e6c9b1565f2ca9f34"
+      "sha256": "69a3c2aaff985dcb0a699c0c2d08e3debc4380da261915f85d5263dbe5a7c922"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=161#snoska65",
@@ -9184,8 +9184,8 @@
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=182#snoska72",
       "title": "тексты",
       "path": "derived/text/p5311_a182_ac83bf92.txt",
-      "chars": 5841,
-      "sha256": "caf055ffbcbd1bf97153a36662e3097744cb9e2d0ae78e33e74fa643d7dff301"
+      "chars": 5842,
+      "sha256": "7b6f88c33d87fc14a02a300b6c52def068bc8e285cc9897f4d00445b76b111c7"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=186#snoska69",
@@ -9247,8 +9247,8 @@
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=235#snoska100",
       "title": "тексты",
       "path": "derived/text/p5311_a235_383883cd.txt",
-      "chars": 35865,
-      "sha256": "906be7c09df7c69cd292eed4b9f2be502cfd83944f745d2cadb27f013fa60684"
+      "chars": 35871,
+      "sha256": "4f41dc5a0a7ab0825f3c1e2fb4c6710a34b0102d94fd0accfd08c8975bc64c6f"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=263#snoska114",
@@ -9282,15 +9282,15 @@
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=284#snoska121",
       "title": "тексты",
       "path": "derived/text/p5311_a284_97a53771.txt",
-      "chars": 128090,
-      "sha256": "b07ddfaca2810de637743db3b8f79fe61fe9ae77f79544318fde0b4c6950c3f9"
+      "chars": 128092,
+      "sha256": "f4c2a457202669a971a34921b6c94a5876cf35120dbc53ffb3865710e6cbaa71"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=292#snoska192",
       "title": "тексты",
       "path": "derived/text/p5311_a292_338b12fe.txt",
       "chars": 4826,
-      "sha256": "c3c7149f424b9c05e6d68c186354f709e1429bfa2d87d7910583a9396e11ae36"
+      "sha256": "8b3aeab3bfe95e9c130d537de294ea5d6cbb9e28637fc265ad6ed152e4a38e13"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=297#snoska193",
@@ -9352,15 +9352,15 @@
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=315#snoska204",
       "title": "тексты",
       "path": "derived/text/p5311_a315_12ed585e.txt",
-      "chars": 32832,
-      "sha256": "100bb262b9379bd3f904d075c114f6cd3d92e409856805423f4222ece1dedeec"
+      "chars": 32836,
+      "sha256": "d2f203065b25978d065ebd5235753a2fdfe3c8b489cf7b657272a1ae9f76a456"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=317#snoska207",
       "title": "тексты",
       "path": "derived/text/p5311_a317_7e703480.txt",
       "chars": 3683,
-      "sha256": "9734ba1279589fcc297978763b93713b7c7a5a032e3027831e8b18cf6bb5f535"
+      "sha256": "bbaa9fa9e533f7fa45669011db5b1f8e957efc72d70c2b041dba170c1bbe5ea9"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=318#snoska6",
@@ -9380,8 +9380,8 @@
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=32#snoska1",
       "title": "тексты",
       "path": "derived/text/p5311_a32_aa12d1af.txt",
-      "chars": 52319,
-      "sha256": "455ab647d60749a7dedbbe4f8c3bfdb00394437a13fbe1150d12c53e6211b4af"
+      "chars": 52323,
+      "sha256": "3ec11e17120b2ec34a2e84ba4086343b2df46c3c08bc2c8236da9fd059e6e24c"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=322#snoska213",
@@ -9401,8 +9401,8 @@
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=338#snoska7",
       "title": "тексты",
       "path": "derived/text/p5311_a338_ed65d528.txt",
-      "chars": 2674,
-      "sha256": "447753f72348b7b46315fa35249f5cb408eff9c7b702e06660da8a90f9f8ffff"
+      "chars": 2679,
+      "sha256": "c97ccd2e15ccdde43ebb510dafa2399476ac82457c35c76e34e511707ad6c842"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=340#snoska221",
@@ -9562,8 +9562,8 @@
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=417#snoska270",
       "title": "тексты",
       "path": "derived/text/p5311_a417_008e1c59.txt",
-      "chars": 24248,
-      "sha256": "378aba57094a1450f63693782b315d692d2fc80d3f27068aefd7e21069d8cbff"
+      "chars": 24254,
+      "sha256": "2257b30f3dc0227c1ed8463ba6b465320f9b36fa93d4e612143a91b608bad7f4"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=419#snoska273",
@@ -9695,15 +9695,15 @@
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=480#snoska291",
       "title": "тексты",
       "path": "derived/text/p5311_a480_57b5c79e.txt",
-      "chars": 32514,
-      "sha256": "8beab436bfa2ba810ab2d84f15badfdf0ed82d8b8528752f13594f9d2456468c"
+      "chars": 32516,
+      "sha256": "8be1cea24d6a1f2b4dc0adb0464a20432513d6682bb0052594bde64c574064b4"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=483#snoska297",
       "title": "тексты",
       "path": "derived/text/p5311_a483_765e71d3.txt",
-      "chars": 6420,
-      "sha256": "99476001a9e22617f019420c3c45f5c20549178116ee06bdb4945bb0160dae12"
+      "chars": 6422,
+      "sha256": "7ee0daac8cd334fd43a27cd2a4ee185710d00a86510ea9c096b9926d12446aa6"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=486#snoska311",
@@ -9744,8 +9744,8 @@
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=517#snoska1_1",
       "title": "тексты",
       "path": "derived/text/p5311_a517_646f8d8b.txt",
-      "chars": 125857,
-      "sha256": "d604435e50d1f2db436bd8430e301522edf209db916752131f72713ef9bd14cc"
+      "chars": 125860,
+      "sha256": "3a692c743f03ac2872d6fda19682605c230b9b92c505bcd66312816a673774bf"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=518#snoska320",
@@ -9828,8 +9828,8 @@
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=583#snoska333",
       "title": "тексты",
       "path": "derived/text/p5311_a583_173891c4.txt",
-      "chars": 2402,
-      "sha256": "6f78fbf61ae891f872a3ea5484180c1477f73773d49187797940423cdde21dee"
+      "chars": 2403,
+      "sha256": "05df1fff1ed4fa99d501918a16ef4d2cedd0b018f9b3bfa43dd7fd521a9dbaf2"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=587#snoska334",
@@ -9933,15 +9933,15 @@
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=611#snoska350",
       "title": "тексты",
       "path": "derived/text/p5311_a611_29b435a5.txt",
-      "chars": 7413,
-      "sha256": "06d7647c633d5a66ffd9e2620aba240fc0c0dead08d29be7dd1ac42d5e927b36"
+      "chars": 7414,
+      "sha256": "876262d5fca56073d4239e75797468ed102a08b6b803f13cc99b910fd9bc9387"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=619#snoska354",
       "title": "тексты",
       "path": "derived/text/p5311_a619_2e8cf81d.txt",
-      "chars": 7519,
-      "sha256": "a83140d247554a3bc8a06a4a455f6e132bcafeb05a7b190d8048a064908bca3c"
+      "chars": 7520,
+      "sha256": "7ef0049ca7bb017ca8a19981e666f2ffa933092d8cf852630190e70edca30eb5"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=620#snoska24",
@@ -10143,8 +10143,8 @@
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=736#snoska23",
       "title": "тексты",
       "path": "derived/text/p5311_a736_2c3ec744.txt",
-      "chars": 1244,
-      "sha256": "5ed1b1e0b8e35670431d73da61a0bbfbb090eb2f8b56b816814b774da4f3f21c"
+      "chars": 1245,
+      "sha256": "1cc710569ef8b6e06638897adcc2373e9a0d7b6883a7b5fcf141207d71a58ffe"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=737#snoska407",
@@ -10158,14 +10158,14 @@
       "title": "тексты",
       "path": "derived/text/p5311_a742_150e5c7f.txt",
       "chars": 4015,
-      "sha256": "d6e085a6eb9bbc35477126f519e1c6538714acb0daf45b475448f947d5244c46"
+      "sha256": "ace5c9a0e80ee385904db42ad971f71d2a008964ccb092253bca2d180915ebf1"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=746#snoska389",
       "title": "тексты",
       "path": "derived/text/p5311_a746_6ee9eb69.txt",
-      "chars": 15767,
-      "sha256": "b802d3468b9f40f47d65058a25482e3dabd5d0ac59855500684eff96654190dc"
+      "chars": 15770,
+      "sha256": "2cb8e775a351592c85264e5d49074cfef2ff3649422c8d60d8c3a04f0de04be2"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=749#snoska393",
@@ -10185,8 +10185,8 @@
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=760#snoska396",
       "title": "тексты",
       "path": "derived/text/p5311_a760_60863ae1.txt",
-      "chars": 13761,
-      "sha256": "f9c3be5f93fff616df77cf569de497d978924dc90cb259d8a275ee6d3aefbe49"
+      "chars": 13762,
+      "sha256": "de83d0d51eb61f003059f506c6e7d06caf58d9ad996b20b4efd6f636723233c0"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=762#snoska23",
@@ -10227,8 +10227,8 @@
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=781#snoska29",
       "title": "тексты",
       "path": "derived/text/p5311_a781_774ea3a5.txt",
-      "chars": 23992,
-      "sha256": "35ab66481e66c0e21585279763ec70934dfb7fb2f09e27192a54f3c05a3cf6d3"
+      "chars": 23994,
+      "sha256": "f7235ed230f36b68526a8019a7797809345e3122501bad92162140bac8f77bf8"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=800#snoska34",
@@ -10353,8 +10353,8 @@
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=89#snoska22",
       "title": "тексты",
       "path": "derived/text/p5311_a89_e5b497ac.txt",
-      "chars": 21208,
-      "sha256": "ca20978c499333e6f04fd12136a6283e5f7fed19b10946e6af60a14d2396bd0d"
+      "chars": 21210,
+      "sha256": "03cc9bc46a60b00e5d332e916c5fd3c63baf1bbcef897c62e4c823befc4a5b3c"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5311&0a0=90#snoska18",
@@ -10374,8 +10374,8 @@
       "url": "https://slovari.ru/default.aspx?s=0&p=5312&0a0=1711#3",
       "title": "тексты",
       "path": "derived/text/p5312_a1711_0acbdf8b.txt",
-      "chars": 85343,
-      "sha256": "4c50f661054210dc7aa5976d6b24007ac5dc20bfc7c697a491ed26a6765d9a7f"
+      "chars": 85359,
+      "sha256": "fa0a0acde00c665d6b491ce88a4fdd6a767ddda2f2fe00b4ce505a02122fd158"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5312&0a0=1712#171",
@@ -10395,8 +10395,8 @@
       "url": "https://slovari.ru/default.aspx?s=0&p=5312&0a0=1714#234",
       "title": "тексты",
       "path": "derived/text/p5312_a1714_93f827cc.txt",
-      "chars": 86419,
-      "sha256": "cde0061631f5d9a398c8e22eb4ce634cb4b2b41fed6ccc620fb2ca98d054abba"
+      "chars": 86421,
+      "sha256": "acdb84015e5966b5dbba75f04339d2a666bab7349d8d3e21c1c67a2d423315f8"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5312&0a0=1715#247",
@@ -10409,8 +10409,8 @@
       "url": "https://slovari.ru/default.aspx?s=0&p=5312&0a0=1716#317",
       "title": "тексты",
       "path": "derived/text/p5312_a1716_427d819d.txt",
-      "chars": 179075,
-      "sha256": "ed61cd68d3430db39f089ae6013e2863ab49818c2d852014eb417b2ca5016354"
+      "chars": 179090,
+      "sha256": "d4da6f2af2e4ba805868fe7580ce99954c4d126d6c6b52b010ef34e5ab9679dc"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5312&0a0=1717#31",
@@ -10465,8 +10465,8 @@
       "url": "https://slovari.ru/default.aspx?s=0&p=5312&0a0=1724#130",
       "title": "тексты",
       "path": "derived/text/p5312_a1724_67f3b844.txt",
-      "chars": 154719,
-      "sha256": "c7e9ab9908eceeeb5e467d0800fcc1b96e9508668dfd640b23027b3889c3b935"
+      "chars": 154722,
+      "sha256": "a6733135afc0a3d4f849fdbdf6b7bb0f866e9a4660aaca709022b70218b0fb46"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5312&0a0=1727#01",
@@ -10493,8 +10493,8 @@
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1729",
       "title": "тексты",
       "path": "derived/text/p5315_a1729_65f2f49f.txt",
-      "chars": 60880,
-      "sha256": "8d717250881e23637818556731379a6aca39817388decdde6b87005be8614793"
+      "chars": 61067,
+      "sha256": "1f0ec5a9f97c0411c92d6a5cddc5ca3c61b216aa56499bd9f4353f82bef4bbfc"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1730#1039",
@@ -10514,22 +10514,22 @@
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1732#1073",
       "title": "тексты",
       "path": "derived/text/p5315_a1732_e1e66503.txt",
-      "chars": 43658,
-      "sha256": "ca6e07884d1f2566eed1aa6e3c5293dd739fc8abdc0e696eb6acc9ea8018e5a5"
+      "chars": 43659,
+      "sha256": "cf7d9e8265acab8f243a7f22b749629387bcb052de5541847aeb3357141255c6"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1733#1089",
       "title": "тексты",
       "path": "derived/text/p5315_a1733_228eeb2d.txt",
-      "chars": 54444,
-      "sha256": "04a4a5aa31fdba985a7bbe05ad9755e4b2979c7718d872011c1c0f08d68f0ec4"
+      "chars": 54458,
+      "sha256": "1ccd46f643ecc3e1f01a9fc72dea59b4b5265ebac9974e19dafa22ec4da7ee6a"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1734#1100",
       "title": "тексты",
       "path": "derived/text/p5315_a1734_60a06ff4.txt",
-      "chars": 44899,
-      "sha256": "2a168f62d2d3b8d6df311a5d7ebcc17e0ae0acc8858b6f5e90c50cb3d74d6d6f"
+      "chars": 44903,
+      "sha256": "0051f68646713d5ced91a0b493dfaa1bdb872463365d373ad0f555c71016398a"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1735",
@@ -10556,8 +10556,8 @@
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1738",
       "title": "тексты",
       "path": "derived/text/p5315_a1738_aa1b2049.txt",
-      "chars": 93178,
-      "sha256": "c1670e2c9bd0e062a8febbc05e89afd9b940b844c7d9cb40af6c7b54f4b40794"
+      "chars": 93302,
+      "sha256": "806ec1f7a4b19adb775ebb3450a6e97b98019b67c970ecfb451603ba0e33e9c4"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1739#1184",
@@ -10612,22 +10612,22 @@
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1746#1334",
       "title": "тексты",
       "path": "derived/text/p5315_a1746_55086bd6.txt",
-      "chars": 53475,
-      "sha256": "d56307a17246618958029d2575a201bb53663f451295938489fce9f1b0775932"
+      "chars": 53477,
+      "sha256": "f642760821000c5782954028ff48356968cb69ad6bb35b24a730032a627dec13"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1747#1344",
       "title": "тексты",
       "path": "derived/text/p5315_a1747_9930f016.txt",
-      "chars": 45061,
-      "sha256": "5c206384c450aea62e7ebd7475b72478a7e959f4b8fd463698202d0300290b63"
+      "chars": 45064,
+      "sha256": "ae6fe2a43b2a6f24370089da071ffb39021b3d6e275824676568158e451c170c"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1748",
       "title": "тексты",
       "path": "derived/text/p5315_a1748_cf7a6569.txt",
-      "chars": 39405,
-      "sha256": "044574ab33c4a76103b374573e0f480c868925620a9b8708163a37bc8099fce1"
+      "chars": 39415,
+      "sha256": "24ca20d6c806cadbe8236ab77c037949138ba9426622cba3762d79fef72383ee"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1749",
@@ -10689,29 +10689,29 @@
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1757#171",
       "title": "тексты",
       "path": "derived/text/p5315_a1757_af73aa1d.txt",
-      "chars": 43542,
-      "sha256": "1c14eff7ef26f247246e57044e2709131ff9326b4bbf01d809681aa5d924f62c"
+      "chars": 43590,
+      "sha256": "a592c66de2f11196958b0e59cce1b90ce4ad2a21f20e05cdd54db7290843d2ce"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1758#1562",
       "title": "тексты",
       "path": "derived/text/p5315_a1758_2ba0adcc.txt",
-      "chars": 52382,
-      "sha256": "51a6dc5d10f410ccb815882b836514b2b9c44dcb97c4afc7299a537013288a47"
+      "chars": 52391,
+      "sha256": "1dc0687ef8eef96473cdf4ddffc606b7cb04ddb7675a9c8603d980d2f0a167c7"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1759#1579",
       "title": "тексты",
       "path": "derived/text/p5315_a1759_76125476.txt",
-      "chars": 48328,
-      "sha256": "b6afd6187017e19fe4a240f931a9c03babd9c3856895d6a264fb23b76da54008"
+      "chars": 48337,
+      "sha256": "7d2a5a6a1e1dcc9534df6f29e4f5d780ef0d3fbd3005e1176c25dbdd338689a8"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1760#1596",
       "title": "тексты",
       "path": "derived/text/p5315_a1760_2b302619.txt",
-      "chars": 30096,
-      "sha256": "f9d38e9e96c717cc3b9ab8abc47faa3cbaffd795801a82203bce2f58f08546fc"
+      "chars": 30163,
+      "sha256": "2c0c68880e58da3a735d1c7a22675dfd91f68b21cec4dc56971be5a41adbc3c9"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1761#1607",
@@ -10759,8 +10759,8 @@
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1767",
       "title": "тексты",
       "path": "derived/text/p5315_a1767_d63f2957.txt",
-      "chars": 42776,
-      "sha256": "df01d8dfafe2efa20b78f828433116febd0906185e9545418dc37b9f97fe7efc"
+      "chars": 42777,
+      "sha256": "da8a949f70233d9a81eb7d4652f3724253dfe748ca458bd8b485b55b8de3f054"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1768",
@@ -10913,8 +10913,8 @@
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1789#208",
       "title": "тексты",
       "path": "derived/text/p5315_a1789_4c60ac32.txt",
-      "chars": 69804,
-      "sha256": "6fdcb51e73eed04d894a933a832c6adb26d23de9ca238cb40242a0f2dd90c14b"
+      "chars": 69817,
+      "sha256": "d8fe1f49bd8117a64688acfc020845c5571b41ec69ff6094e9eb93d79670f33a"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1790#2092",
@@ -11067,8 +11067,8 @@
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1811#283",
       "title": "тексты",
       "path": "derived/text/p5315_a1811_58db4ee1.txt",
-      "chars": 42003,
-      "sha256": "8ff792903eabdbf5dfc8aa372071a4f6c192f02be0bd292e85fdc550f23324b4"
+      "chars": 42011,
+      "sha256": "73abe853c701449f568002116435542d20e2301439352d11b50612c03279be7c"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1812#2585",
@@ -11165,8 +11165,8 @@
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1825#284",
       "title": "тексты",
       "path": "derived/text/p5315_a1825_60517106.txt",
-      "chars": 78447,
-      "sha256": "d26934191dd858cfe2478ae47ffa7c6d0be20399643003ae5f7ab5ec63a8170f"
+      "chars": 78453,
+      "sha256": "114a6e556c3fead401965789a124a5e4ef907376872eafdd0f1b3e4ebb68f4c3"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1826#2865",
@@ -11270,50 +11270,50 @@
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1840#328",
       "title": "тексты",
       "path": "derived/text/p5315_a1840_25d7fed8.txt",
-      "chars": 77207,
-      "sha256": "9a5b0be935da6cea0146af5afb1f4df3ad9f420cf77a18a4d23097b6e8e48058"
+      "chars": 77217,
+      "sha256": "2e88e3f68daa165a67e969aa0186a1b4e48b69a56274298e916d6c2a45be386d"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1841#33",
       "title": "тексты",
       "path": "derived/text/p5315_a1841_95cb8fbb.txt",
-      "chars": 66003,
-      "sha256": "94cd76739203f43b3c231a7c37ea57062ab961eac658eba83643dc6611dc1de5"
+      "chars": 66301,
+      "sha256": "e1a3adc13cb75e34f50250b3c1388ddaa2d38e72912d2f98dc57fae28b79df37"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1842#380",
       "title": "тексты",
       "path": "derived/text/p5315_a1842_1be9fae9.txt",
-      "chars": 74288,
-      "sha256": "38465d54ab60acf20c9bb22a8cf4ba81830e753cdc76f4b200546c34809e4fa0"
+      "chars": 74291,
+      "sha256": "fc239b29e03148edf2ef3b38ca7f3dcfeff053d6c7ececa2f0eddc6e217ce5c6"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1843#467",
       "title": "тексты",
       "path": "derived/text/p5315_a1843_64870332.txt",
-      "chars": 71719,
-      "sha256": "1631a2d02a3b71c03e5c16f63724709fff8707be9eecc2bbc476fa4af0a17df4"
+      "chars": 71728,
+      "sha256": "a3174751a7ea50d437667b55b34746a70158437b8fc92ebaa267ebd1aab9feee"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1844#504",
       "title": "тексты",
       "path": "derived/text/p5315_a1844_26d3ed1f.txt",
-      "chars": 45736,
-      "sha256": "2f4a6cd2970b8a8e82200ef810b52549864f45c6132e15582a7f7f2bc3feacb1"
+      "chars": 45740,
+      "sha256": "b2be72c6cbde0e8d36d8b9b33793983538ad7278fb1850c5e8bcbeabdd8e15fe"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1845#573",
       "title": "тексты",
       "path": "derived/text/p5315_a1845_ab80fc8d.txt",
-      "chars": 59860,
-      "sha256": "f45e7a5724c16b15143261778a0fa6187c2ed743c7598bf19b9c85f3f865a826"
+      "chars": 59863,
+      "sha256": "8b02d6b4bd29a2ffe2f6e8b6c670db1f0ef8f3a73279dba829e13ba7ce791b6b"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1846#59",
       "title": "тексты",
       "path": "derived/text/p5315_a1846_3c79c2bd.txt",
-      "chars": 60768,
-      "sha256": "6e0524d3fa52b9f9667e7292edb140f72eb1b8052ddf494186e015d745bb0493"
+      "chars": 60865,
+      "sha256": "71adb874065ca6f2066aedb7feb73e170f69054878ccb7e40bfb09e6017ee179"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1847#608",
@@ -11326,15 +11326,15 @@
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1848#617",
       "title": "тексты",
       "path": "derived/text/p5315_a1848_75e974ca.txt",
-      "chars": 98924,
-      "sha256": "23d2d588d28ad802e9b6b1e41460d449442f0d6adffee55a724fb3b7c9a0f2ff"
+      "chars": 98926,
+      "sha256": "3d6cbdee3c1e63b6bbcd6ce2e14e1f0129a2abc334a00e982e8f3506d37af71f"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1849#646",
       "title": "тексты",
       "path": "derived/text/p5315_a1849_95aba125.txt",
-      "chars": 63764,
-      "sha256": "f78245d8ec17a9432610299a09dc011837c850979d593e91e0d764d919f2c57f"
+      "chars": 63775,
+      "sha256": "33ccc26bf1c3cd59b2c865340b7e6dc1d7001fda260be371483ad70f4e4e5c79"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1850#694",
@@ -11347,36 +11347,36 @@
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1851#727",
       "title": "тексты",
       "path": "derived/text/p5315_a1851_675bd076.txt",
-      "chars": 43059,
-      "sha256": "1f2cda4a6114110ac45b6ba4b4e7119dceb75cb6ad1590ad6818862f4cd62fc2"
+      "chars": 43060,
+      "sha256": "af8314e5ad6e7ff108dcf21330231811fc692f912641a6cbf12341b8c0231dbc"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1852#781",
       "title": "тексты",
       "path": "derived/text/p5315_a1852_6fc206dc.txt",
-      "chars": 51418,
-      "sha256": "c03f83ff446a8c49d1199a5c2f24508ccf805f5950cf6482d4de10e42d1d4468"
+      "chars": 51420,
+      "sha256": "9c55d5d6a32f6fe0703c449e79915e1c20d8d01a0368bcb2e883fc8a8afe173e"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1853#115",
       "title": "тексты",
       "path": "derived/text/p5315_a1853_54b7c98a.txt",
-      "chars": 59511,
-      "sha256": "c1070b77182dcec37adfb3ee821af949684381a15d9653b3cf95f98bf062bf4f"
+      "chars": 59577,
+      "sha256": "f5360bec778071c0eb122b0db548e5274189335aa772ddd94acbbbd086ccc3b1"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1854#793",
       "title": "тексты",
       "path": "derived/text/p5315_a1854_2fd033d9.txt",
-      "chars": 66166,
-      "sha256": "0d019b89915899f5a2d6fc7faaebe9951fd58fe14e47551df94bab6c387b4143"
+      "chars": 66167,
+      "sha256": "1f5e89188b366399304f88fa07f34628c451de9a9664d0d7fe7be4fbbdd88302"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1855#842",
       "title": "тексты",
       "path": "derived/text/p5315_a1855_9ea41f72.txt",
-      "chars": 34842,
-      "sha256": "9b0e9907e60e5809b9bf7e5486d1db4db273753ceebcf940b87cc7edb7edc5fa"
+      "chars": 34851,
+      "sha256": "b15f5c689ef0abbbd1f066ebb7ac44e5436ebbc207145ff5996db8055437968c"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1856#850",
@@ -11389,8 +11389,8 @@
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1857#913",
       "title": "тексты",
       "path": "derived/text/p5315_a1857_29468452.txt",
-      "chars": 46514,
-      "sha256": "2682158c51ce82758ffcd998f65c6c5e3648ffa226ded4284fa9e589fb6b3e01"
+      "chars": 46515,
+      "sha256": "5abe345689b6abbd4430d6d64c69c296d1b4ac6bd83487cb1569c4580a569131"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1858#959",
@@ -11403,8 +11403,8 @@
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1859#982",
       "title": "тексты",
       "path": "derived/text/p5315_a1859_11a10d68.txt",
-      "chars": 58274,
-      "sha256": "ba0556e06193b2df5bde15c5bf4a87178ec0a016d3830131cd771135c1c12429"
+      "chars": 58275,
+      "sha256": "758202d2aa65714606373029ec0b89960ecb3dbdd0900e8cf9eddc2aaf1542b5"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1860",
@@ -11515,8 +11515,8 @@
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1876",
       "title": "тексты",
       "path": "derived/text/p5315_a1876_d3418ed0.txt",
-      "chars": 22528,
-      "sha256": "cbd7a35fa75a730a9638c3cc518c65af8137ca99d38638f4ef40817025fe3097"
+      "chars": 22529,
+      "sha256": "e9c21945cc404de938550675d92043e14b42c5e900beb0c89d223d2e6257092d"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5315&0a0=1883",
@@ -11809,8 +11809,8 @@
       "url": "https://slovari.ru/default.aspx?s=0&p=5322&0a0=2341#515",
       "title": "тексты",
       "path": "derived/text/p5322_a2341_5abfcf00.txt",
-      "chars": 61903,
-      "sha256": "41b508ffe6c7cfc547cc815e98e216cf372253636f7656096c7c395346e10665"
+      "chars": 61904,
+      "sha256": "23b92bc1bca56649b791bd270513978bfa7e1afeea64e6501a0deae26b6b874b"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5322&0a0=2342#53",
@@ -11900,8 +11900,8 @@
       "url": "https://slovari.ru/default.aspx?s=0&p=5322&0a0=2354#2431",
       "title": "тексты",
       "path": "derived/text/p5322_a2354_7effd298.txt",
-      "chars": 44967,
-      "sha256": "b9d69091b44a7a9bc83fb72ebfa24940f1f142124779acddaf357a177ed1cd5f"
+      "chars": 44969,
+      "sha256": "71a5117636f17e4e33abc7d10582b35b9dcbdcd34a00e5e6d35a80972134ddf0"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5322&0a0=2355#2591",
@@ -11943,7 +11943,7 @@
       "title": "тексты",
       "path": "derived/text/p5322_a2360_3bc5e922.txt",
       "chars": 60333,
-      "sha256": "18e65164382531040a18b2ee11f30c220d9d6a6b20c994ba66dd08b272866489"
+      "sha256": "269803cc30d7e0a5cf05f8abd1c8ae78642109fa672b5044bd93df632eb43642"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5323",
@@ -12461,7 +12461,7 @@
       "title": "тексты",
       "path": "derived/text/p5335_a2479_e486f582.txt",
       "chars": 22450,
-      "sha256": "0b823a129718065a93628d142bfb052fc4bbf1290022584a2edd54225ea52af3"
+      "sha256": "35297e44842b86e8becbd555c36e1cb54f416205122f4758d063c82b86c6b7e9"
     },
     {
       "url": "https://slovari.ru/default.aspx?s=0&p=5336&0a0=2390#94",
@@ -12568,8 +12568,8 @@
   "rights": "Publication authorized by repo owner 26-11-2026 (publisher rights). Source text included.",
   "unicode_normalization": {
     "date": "2026-11-27",
-    "text_u0096_to_u2013": 0,
-    "doc_replacement_fixed": 2,
+    "text_u0096_to_u2013": 34434,
+    "doc_replacement_fixed": 0,
     "doc_bel_to_u2013": 0,
     "remaining_ambiguous_c1": {
       "0x9f": 1,
@@ -12578,5 +12578,455 @@
       "0x82": 1
     },
     "note": "Web fonts are typography only; encoding is fully Unicode."
+  },
+  "phonetic_glyph_map": {
+    "date": "2026-11-27",
+    "mapping": {
+      "0x3019": "ш̄",
+      "0x3007": "ж̄",
+      "0x300e": "н̄",
+      "0x3017": "ц̄"
+    },
+    "counts": {
+      "0x3007": 462,
+      "0x3019": 1706,
+      "0x300e": 27,
+      "0x3017": 12
+    },
+    "evidence": "Grammatica TTF glyph rendering + textual context; 67 other CJK-range code points left untouched"
+  },
+  "font_glyph_map": {
+    "date": "2026-11-27",
+    "count": 71,
+    "entries": {
+      "0x3019": {
+        "unicode": "ш̄",
+        "confidence": "high",
+        "glyph": "long ш"
+      },
+      "0x3007": {
+        "unicode": "ж̄",
+        "confidence": "high",
+        "glyph": "long ж"
+      },
+      "0x300e": {
+        "unicode": "н̄",
+        "confidence": "high",
+        "glyph": "long н"
+      },
+      "0x3017": {
+        "unicode": "ц̄",
+        "confidence": "high",
+        "glyph": "long ц"
+      },
+      "0x318d": {
+        "unicode": "й̄",
+        "confidence": "high",
+        "glyph": "Й with macron"
+      },
+      "0x318f": {
+        "unicode": "й́",
+        "confidence": "high",
+        "glyph": "Й with acute"
+      },
+      "0x318e": {
+        "unicode": "е́",
+        "confidence": "high",
+        "glyph": "e with acute"
+      },
+      "0x3012": {
+        "unicode": "е̄",
+        "confidence": "high",
+        "glyph": "e with macron"
+      },
+      "0x3008": {
+        "unicode": "е̄",
+        "confidence": "high",
+        "glyph": "e with macron"
+      },
+      "0x3006": {
+        "unicode": "е̄",
+        "confidence": "high",
+        "glyph": "e with macron"
+      },
+      "0x3010": {
+        "unicode": "п̄",
+        "confidence": "high",
+        "glyph": "П with macron"
+      },
+      "0x3003": {
+        "unicode": "в̄",
+        "confidence": "high",
+        "glyph": "В with macron"
+      },
+      "0x3013": {
+        "unicode": "т̄",
+        "confidence": "high",
+        "glyph": "Т with macron"
+      },
+      "0x301b": {
+        "unicode": "б̄",
+        "confidence": "high",
+        "glyph": "Б with macron"
+      },
+      "0x301f": {
+        "unicode": "ю̄",
+        "confidence": "high",
+        "glyph": "Ю with macron"
+      },
+      "0x3169": {
+        "unicode": "б̄",
+        "confidence": "high",
+        "glyph": "б with macron"
+      },
+      "0x3005": {
+        "unicode": "д̄",
+        "confidence": "high",
+        "glyph": "д with macron"
+      },
+      "0x3011": {
+        "unicode": "р̄",
+        "confidence": "high",
+        "glyph": "р with macron"
+      },
+      "0x301c": {
+        "unicode": "ы̄",
+        "confidence": "high",
+        "glyph": "Ы with macron"
+      },
+      "0x3163": {
+        "unicode": "э̄",
+        "confidence": "high",
+        "glyph": "э with macron"
+      },
+      "0x3063": {
+        "unicode": "ё̄",
+        "confidence": "high",
+        "glyph": "ё with macron"
+      },
+      "0x306e": {
+        "unicode": "э́",
+        "confidence": "high",
+        "glyph": "э with acute"
+      },
+      "0x3189": {
+        "unicode": "ӓ́",
+        "confidence": "high",
+        "glyph": "a with diaeresis + acute"
+      },
+      "0x318b": {
+        "unicode": "ӱ́",
+        "confidence": "high",
+        "glyph": "y with diaeresis + acute"
+      },
+      "0x318a": {
+        "unicode": "ӧ́",
+        "confidence": "high",
+        "glyph": "o with diaeresis + acute"
+      },
+      "0x3186": {
+        "unicode": "ӓ",
+        "confidence": "high",
+        "glyph": "a with diaeresis"
+      },
+      "0x3188": {
+        "unicode": "ӱ",
+        "confidence": "high",
+        "glyph": "u with diaeresis"
+      },
+      "0x3043": {
+        "unicode": "ё",
+        "confidence": "high",
+        "glyph": "ё"
+      },
+      "0x3046": {
+        "unicode": "е̂",
+        "confidence": "high",
+        "glyph": "e with circumflex"
+      },
+      "0x318c": {
+        "unicode": "е̂",
+        "confidence": "high",
+        "glyph": "e with circumflex"
+      },
+      "0x3066": {
+        "unicode": "е̧̄",
+        "confidence": "high",
+        "glyph": "e with macron + cedilla"
+      },
+      "0x3064": {
+        "unicode": "е̧́",
+        "confidence": "high",
+        "glyph": "e with acute + cedilla"
+      },
+      "0x305b": {
+        "unicode": "е̨",
+        "confidence": "high",
+        "glyph": "e with ogonek"
+      },
+      "0x3085": {
+        "unicode": "и̌",
+        "confidence": "high",
+        "glyph": "i with caron"
+      },
+      "0x3161": {
+        "unicode": "ъ̄²",
+        "confidence": "high",
+        "glyph": "ъ with macron + superscript 2"
+      },
+      "0x3034": {
+        "unicode": "ү",
+        "confidence": "high",
+        "glyph": "u with stroke"
+      },
+      "0x3040": {
+        "unicode": "я̆",
+        "confidence": "medium",
+        "glyph": "я with arc below"
+      },
+      "0x302c": {
+        "unicode": "л̆",
+        "confidence": "medium",
+        "glyph": "Л with arc below"
+      },
+      "0x303f": {
+        "unicode": "ю̆",
+        "confidence": "medium",
+        "glyph": "Ю with arc below"
+      },
+      "0x3028": {
+        "unicode": "з̆",
+        "confidence": "medium",
+        "glyph": "з with arc below"
+      },
+      "0x302d": {
+        "unicode": "м̆",
+        "confidence": "medium",
+        "glyph": "М with arc below"
+      },
+      "0x3033": {
+        "unicode": "т̆",
+        "confidence": "medium",
+        "glyph": "Т with arc below"
+      },
+      "0x3031": {
+        "unicode": "р̆",
+        "confidence": "medium",
+        "glyph": "р with arc below"
+      },
+      "0x3027": {
+        "unicode": "ӂ",
+        "confidence": "medium",
+        "glyph": "ж with arc below"
+      },
+      "0x302b": {
+        "unicode": "к̆",
+        "confidence": "medium",
+        "glyph": "К with arc below"
+      },
+      "0x3164": {
+        "unicode": "з́",
+        "confidence": "medium",
+        "glyph": "з with acute"
+      },
+      "0x3004": {
+        "unicode": "Γ",
+        "confidence": "medium",
+        "glyph": "Greek Gamma glyph"
+      },
+      "0x3184": {
+        "unicode": "Λ",
+        "confidence": "medium",
+        "glyph": "Greek lambda glyph"
+      },
+      "0x3179": {
+        "unicode": "¯",
+        "confidence": "medium",
+        "glyph": "spacing macron, precedes stressed vowel"
+      },
+      "0x317a": {
+        "unicode": "¯",
+        "confidence": "medium",
+        "glyph": "spacing macron, precedes stressed vowel"
+      },
+      "0x317d": {
+        "unicode": "˘",
+        "confidence": "medium",
+        "glyph": "breve mark"
+      },
+      "0x3183": {
+        "unicode": "˘",
+        "confidence": "medium",
+        "glyph": "arc below/breve"
+      },
+      "0x3185": {
+        "unicode": "˘",
+        "confidence": "medium",
+        "glyph": "arc below/breve"
+      },
+      "0x3180": {
+        "unicode": "⌒",
+        "confidence": "medium",
+        "glyph": "arc above"
+      },
+      "0x317c": {
+        "unicode": "⌒",
+        "confidence": "medium",
+        "glyph": "intonation arc"
+      },
+      "0x317e": {
+        "unicode": "⌒",
+        "confidence": "medium",
+        "glyph": "intonation arc"
+      },
+      "0x317f": {
+        "unicode": "⌒",
+        "confidence": "medium",
+        "glyph": "intonation arc"
+      },
+      "0x316c": {
+        "unicode": "┐",
+        "confidence": "medium",
+        "glyph": "corner mark"
+      },
+      "0x316b": {
+        "unicode": "^",
+        "confidence": "medium",
+        "glyph": "caret mark"
+      },
+      "0x3170": {
+        "unicode": "\\",
+        "confidence": "medium",
+        "glyph": "slash mark"
+      },
+      "0x3176": {
+        "unicode": "\\",
+        "confidence": "medium",
+        "glyph": "slash mark"
+      },
+      "0x3173": {
+        "unicode": "/",
+        "confidence": "medium",
+        "glyph": "slash mark"
+      },
+      "0x3178": {
+        "unicode": "\\",
+        "confidence": "medium",
+        "glyph": "slash mark"
+      },
+      "0x3177": {
+        "unicode": "\\",
+        "confidence": "medium",
+        "glyph": "slash mark"
+      },
+      "0x3160": {
+        "unicode": "1²",
+        "confidence": "high",
+        "glyph": "1 + superscript 2"
+      },
+      "0x3162": {
+        "unicode": "4⁶",
+        "confidence": "high",
+        "glyph": "4 + superscript 6"
+      },
+      "0x3167": {
+        "unicode": "5³",
+        "confidence": "high",
+        "glyph": "5 + superscript 3"
+      },
+      "0x3168": {
+        "unicode": "5⁷",
+        "confidence": "high",
+        "glyph": "5 + superscript 7"
+      },
+      "0x3165": {
+        "unicode": "4²",
+        "confidence": "high",
+        "glyph": "4 + superscript 2"
+      },
+      "0x315a": {
+        "unicode": "1̣",
+        "confidence": "high",
+        "glyph": "1 with dot below"
+      },
+      "0x30e6": {
+        "unicode": "о̄",
+        "confidence": "high",
+        "glyph": "o with macron"
+      }
+    },
+    "occurrences": {
+      "0x3010": 16,
+      "0x3004": 34,
+      "0x3028": 4,
+      "0x3012": 44,
+      "0x303f": 1,
+      "0x3006": 1,
+      "0x302c": 6,
+      "0x3043": 3,
+      "0x301f": 3,
+      "0x301b": 2,
+      "0x3063": 1,
+      "0x3064": 1,
+      "0x3066": 2,
+      "0x3040": 4,
+      "0x3027": 1,
+      "0x3008": 14,
+      "0x3085": 1,
+      "0x3007": 244,
+      "0x301c": 1,
+      "0x3034": 1,
+      "0x3033": 1,
+      "0x302b": 1,
+      "0x3019": 979,
+      "0x317d": 11,
+      "0x300e": 12,
+      "0x3017": 5,
+      "0x318d": 42,
+      "0x318f": 62,
+      "0x318e": 52,
+      "0x3003": 4,
+      "0x3011": 1,
+      "0x3189": 34,
+      "0x318b": 36,
+      "0x318a": 32,
+      "0x3046": 6,
+      "0x318c": 6,
+      "0x302d": 4,
+      "0x3031": 2,
+      "0x3183": 216,
+      "0x3180": 81,
+      "0x3184": 828,
+      "0x306e": 20,
+      "0x3179": 374,
+      "0x317a": 202,
+      "0x317c": 2,
+      "0x317e": 2,
+      "0x317f": 2,
+      "0x316c": 50,
+      "0x316b": 12,
+      "0x3170": 30,
+      "0x3176": 26,
+      "0x3173": 18,
+      "0x3177": 2,
+      "0x3169": 10,
+      "0x3005": 2,
+      "0x3163": 2,
+      "0x3186": 2,
+      "0x3188": 2,
+      "0x3161": 6,
+      "0x3164": 2,
+      "0x3160": 4,
+      "0x3162": 4,
+      "0x3167": 4,
+      "0x3168": 4,
+      "0x3165": 2,
+      "0x3185": 6,
+      "0x3013": 8,
+      "0x315a": 2,
+      "0x3178": 4,
+      "0x30e6": 1
+    },
+    "method": "shape-faithful transcription from Grammatica TTF glyph rendering; medium-confidence tone/Greek marks need scholarly review"
   }
 }

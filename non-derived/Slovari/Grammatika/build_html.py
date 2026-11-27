@@ -99,8 +99,9 @@ def page(title: str, crumb: str, body: str, up: str = "../index.html") -> str:
         "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">"
         f"<title>{H.escape(title)} — Русская грамматика / slovari.ru</title>"
         f"<style>{CSS.replace('__FONT_BASE__', 'fonts/' if up == 'index.html' else '../fonts/')}</style></head><body>"
-        f"<header><a href=\"index.html\">ГРАММАТИКА.ру</a> · "
-        f"<a href=\"{up}\">Все произведения</a></header><main>"
+        f'<header><a href="index.html">'
+        f'{"ГРАММАТИКА.ру" if up == "index.html" else "Оглавление произведения"}'
+        f'</a> · <a href="{up}">Все произведения</a></header><main>'
         f"<nav class=\"crumb\">{crumb}</nav><h1>{H.escape(title)}</h1>{body}"
         "<p class=\"source\">Источник: slovari.ru, раздел ГРАММАТИКА. "
         "Оцифровка: Академия наук СССР, Институт русского языка, М.: Наука, 1980.</p>"
@@ -191,7 +192,12 @@ for work in WORKS:
         chapters = ordered[pid]
         rows_html = []
         for i, c in enumerate(chapters):
-            text = pathlib.Path(ROOT / c["row"]["path"]).read_text(encoding="utf-8")
+            # Prefer the stress-recovered layer when present (U+0301 on
+            # vowels recovered from the source's CyrAC font spans).
+            stem = slug(c["p"], c["a0"], c["row"]["path"])
+            stressed = ROOT / "derived" / "stress" / (stem + ".txt")
+            src = stressed if stressed.is_file() else ROOT / c["row"]["path"]
+            text = src.read_text(encoding="utf-8")
             prev_link = (
                 f'<a href="{chapters[i-1]["file"]}">← {H.escape(chapters[i-1]["title"][:60])}</a>'
                 if i else "<span></span>"
@@ -278,18 +284,29 @@ for work in WORKS:
     )
     print(f'p{work["p"]}: {len(chapter_files)} chapter pages, {len(sections)} sections')
 
-(OUT / "index.html").write_text(
-    page(
-        "ГРАММАТИКА — русские грамматики slovari.ru",
-        "ГРАММАТИКА",
-        f'<p>Семь произведений из раздела «Грамматика» сайта slovari.ru. '
-        f'Все страницы работают локально, без сервера и сети.</p>'
-        f'<ol class="toc">{"".join(master)}</ol>'
-        f'<p class="meta">Собрано {m["pages"]:,} страниц источника; '
-        f'в HTML-издании {sum(n for _, n in work_stats):,} страниц. '
-        f'<a href="../README.md">О правах и происхождении</a></p>',
-        up="index.html",
-    ),
-    encoding="utf-8",
+master_body = (
+    f'<p>Семь произведений из раздела «Грамматика» сайта slovari.ru. '
+    f'Все страницы работают локально, без сервера и сети.</p>'
+    f'<ol class="toc">{"".join(master)}</ol>'
+    f'<p class="meta">Собрано {m["pages"]:,} страниц источника; '
+    f'в HTML-издании {sum(n for _, n in work_stats):,} страниц. '
+    f'<a href="../README.md">О правах и происхождении</a></p>'
 )
-print(f"html/index.html: {len(WORKS)} works")
+master_title = "ГРАММАТИКА — русские грамматики slovari.ru"
+(OUT / "index.html").write_text(
+    page(master_title, "ГРАММАТИКА", master_body, up="index.html"), encoding="utf-8"
+)
+# The in-app preview cannot follow ../ paths, so keep a copy of the master
+# index inside every work folder as all.html.
+for work in WORKS:
+    own = "p" + work["p"]
+    local_body = master_body
+    for other in WORKS:
+        op = "p" + other["p"]
+        target = "index.html" if op == own else "../" + op + "/index.html"
+        local_body = local_body.replace(f'href="{op}/index.html"', f'href="{target}"')
+    local_body = local_body.replace('href="../README.md"', 'href="../../README.md"')
+    (OUT / own / "all.html").write_text(
+        page(master_title, "ГРАММАТИКА", local_body, up="all.html"), encoding="utf-8"
+    )
+print(f"html/index.html + {len(WORKS)} all.html copies: {len(WORKS)} works")
