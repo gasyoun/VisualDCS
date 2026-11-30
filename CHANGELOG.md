@@ -1,4 +1,4 @@
-_Created: 06-06-2026 · Last updated: 24-10-2026_
+_Created: 06-06-2026 · Last updated: 30-11-2026_
 
 # Changelog
 
@@ -9,7 +9,9 @@ Day-to-day session state lives in [`.ai_state.md`](https://github.com/gasyoun/Vi
 durable, user-facing milestones.
 
 ## [Unreleased]
+<!-- entries land in changelog_queue/ -- appended via tools/changelog_queue_consume.py, consumed by cut_release.py at release-cut (H3355); direct bullets here are hook-blocked -->
 
+## [0.1.0] - 2026-11-30
 - **Bug hunt fix pass 24.10.2026 — the tests are enforced, the F4 tool runs anywhere** —
   follow-up to the same-day hunt (three requested MEDIUMs). `tests/test_nominal_dashboard.js`
   stops asserting "exactly one inline `<script>`" (H5741 added the class-split panel); it now
