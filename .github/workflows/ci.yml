@@ -23,7 +23,7 @@ jobs:
     name: Markdown lint
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       - uses: actions/setup-node@v7
         with:
           node-version: "20"
@@ -36,7 +36,7 @@ jobs:
     name: YAML lint
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       - uses: actions/setup-python@v7
       - run: pip install pyyaml
       - name: Validate all YAML
@@ -58,7 +58,7 @@ jobs:
     name: Python lint (if any .py present)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       - id: check
         run: |
           if find . -name "*.py" -not -path "./.git/*" | head -1 | grep -q .; then
@@ -78,7 +78,7 @@ jobs:
     name: JS lint (if package.json present)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       - id: check
         run: |
           if [ -f package.json ]; then
@@ -100,7 +100,7 @@ jobs:
     name: Node render tests
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       - uses: actions/setup-node@v7
         with:
           node-version: "20"
@@ -121,7 +121,7 @@ jobs:
     name: Python contract tests (DB-free)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
