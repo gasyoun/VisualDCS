@@ -62,7 +62,7 @@ jobs:
             /src/DCS-data-2026/*.py
             /src/DCS-data-2021/timws.csv
             /src/DCS-data-2021/_8.csv
-      - uses: actions/setup-python@v7
+      - uses: actions/setup-python@v7.1.0
         with:
           python-version: "3.12"
       - name: Regenerate
