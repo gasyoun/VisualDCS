@@ -152,23 +152,27 @@ function formMatches(p){
   return tokens.indexOf(f) !== -1;
 }
 
-function applyFormFilter(form){
-  matchForm = form;
+function renderFormNote(count){
   const note = document.getElementById('form-note');
-  const n = filtered().length;
+  if(!matchForm){
+    note.style.display = 'none';
+    note.innerHTML = '';
+    return;
+  }
   note.innerHTML = `<strong>📖 Открыто из парадигм-браузера: пассажи со словоформой «${escapeHtml(matchForm)}»</strong> — ` +
-    `найдено ${n} из ${PASSAGES.length}. ` +
+    `найдено ${count} из ${PASSAGES.length}. ` +
     `<span style="color:#7a6a2a">Точное совпадение словоформы (регистр не важен); сандхи-слитые формы не находятся.</span> ` +
     `<button class="rb" onclick="clearFormFilter()">✕ сбросить</button>`;
   note.style.display = 'block';
+}
+
+function applyFormFilter(form){
+  matchForm = form;
   render();
 }
 
 function clearFormFilter(){
   matchForm = null;
-  const note = document.getElementById('form-note');
-  note.style.display = 'none';
-  note.innerHTML = '';
   render();
 }
 
@@ -185,6 +189,7 @@ function filtered(){
 
 function render(){
   const items = filtered();
+  renderFormNote(items.length);
   document.getElementById('count-note').textContent = `${items.length} из ${PASSAGES.length}`;
   document.getElementById('list').innerHTML = items.map(p => `
     <div class="card">
