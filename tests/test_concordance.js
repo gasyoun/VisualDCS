@@ -89,6 +89,18 @@ check('an ASCII query without diacritics still matches an IAST-keyed form', () =
   assert.ok(out.includes('kuryāt'), 'diacritic-insensitive match failed for kuryat -> kuryāt');
 });
 
+check('pasted IAST in decomposed Unicode matches and highlights like composed IAST', () => {
+  for (const form of ['kuryāt', 'uvāca']) {
+    const decomposed = form.normalize('NFD');
+    assert.notStrictEqual(decomposed, form, 'fixture must contain a decomposed vowel');
+    const expected = search(form);
+    const expectedCount = els['meta-row'].textContent;
+    assert.ok(expected.includes('<mark>' + form + '</mark>'), 'composed form was not highlighted: ' + form);
+    assert.ok(search(decomposed) === expected, 'decomposed form returned different results or highlighting: ' + form);
+    assert.strictEqual(els['meta-row'].textContent, expectedCount);
+  }
+});
+
 check('an unmatched query shows the no-results message, not a crash', () => {
   const out = search('zzzzznonexistent');
   assert.ok(/Ничего не найдено/.test(out), 'no-results message missing');

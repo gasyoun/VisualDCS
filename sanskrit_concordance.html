@@ -133,7 +133,7 @@ function renderResults(query){
 }
 
 function onQuery(){
-  renderResults(document.getElementById('q').value.trim());
+  renderResults(document.getElementById('q').value.trim().normalize('NFC'));
 }
 
 initHeader();
