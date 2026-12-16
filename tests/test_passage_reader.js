@@ -147,6 +147,39 @@ check('applyFormFilter narrows to passages containing the form and marks matches
   assert.ok(/class="vf fm"/.test(els.list.innerHTML), 'matched verb form not outlined (vf fm)');
 });
 
+check('the linked form count follows the displayed genre and difficulty intersection', () => {
+  const matches = passagesWith('kuru');
+  const prose = matches.filter(p => p.genre === 'Narrative Prose');
+  const assertCount = expected => {
+    const count = `${expected} из ${PASSAGES.length}`;
+    assert.strictEqual(cardCount(), expected, 'wrong number of cards');
+    assert.strictEqual(els['count-note'].textContent, count, 'wrong list count');
+    assert.ok(els['form-note'].innerHTML.includes(`найдено ${count}.`), 'the linked form banner still shows a stale count');
+  };
+
+  try {
+    sandbox.applyFormFilter(sandbox.parseFormParam('?form=kuru'));
+    assertCount(matches.length);
+    sandbox.setGenre('Narrative Prose', makeEl('button'));
+    assertCount(prose.length);
+    sandbox.setDiff(1, makeEl('button'));
+    assertCount(prose.filter(p => p.diff === 1).length);
+    sandbox.setDiff(4, makeEl('button'));
+    assertCount(prose.filter(p => p.diff === 4).length);
+    sandbox.setDiff('all', makeEl('button'));
+    assertCount(prose.length);
+
+    sandbox.clearFormFilter();
+    assert.strictEqual(els['form-note'].style.display, 'none', 'banner did not hide on reset');
+    assert.strictEqual(cardCount(), PASSAGES.filter(p => p.genre === 'Narrative Prose').length,
+      'clearing the form should keep the genre filter');
+  } finally {
+    sandbox.clearFormFilter();
+    sandbox.setDiff('all', makeEl('button'));
+    sandbox.setGenre('all', makeEl('button'));
+  }
+});
+
 check('a matched non-verb form is outlined without a frequency tooltip', () => {
   // first token present in some passage but not a VF-keyed verb form
   let probe = null;
