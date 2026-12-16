@@ -30,10 +30,11 @@ function check(name, fn) {
 function makeEl(tag) {
   return { tagName: tag, innerHTML: '', textContent: '', _attrs: {},
     setAttribute(k, v) { this._attrs[k] = v; },
-    getAttribute(k) { return this._attrs[k]; } };
+    getAttribute(k) { return this._attrs[k]; },
+    focus() { document.activeElement = this; } };
 }
 const els = { app: makeEl('div') };
-const document = { getElementById: (id) => els[id] || (els[id] = makeEl('div')) };
+const document = { activeElement: null, getElementById: (id) => els[id] || (els[id] = makeEl('div')) };
 const sandbox = { document, console, window: null };
 sandbox.window = sandbox;
 vm.createContext(sandbox);
@@ -68,6 +69,22 @@ const out = () => els.app.innerHTML
   + (els.lemmallist ? els.lemmallist.innerHTML : '')
   + (els.detail ? els.detail.innerHTML : '');
 const fmt = (n) => n.toLocaleString('ru-RU');
+const detailLemma = () => els.detail.innerHTML.match(/<(h2|span) class="big"[^>]*>([^<]*)<\/\1>/)?.[2];
+
+// Node has no native focus/keyboard event synthesis. Assert the HTML contract
+// that gives Tab/Enter/Space their browser behavior, then exercise the exact
+// click binding that the native button runs (no event-specific app handler).
+function activateButton(tag) {
+  assert.match(tag, /^<button\b/, 'expected a native tab-focusable button');
+  assert.match(tag, /\btype="button"/);
+  assert.doesNotMatch(tag, /\s(?:disabled|tabindex)\b/);
+  const handler = tag.match(/\sonclick="([^"]+)"/)?.[1];
+  assert.ok(handler, 'native button has no activation binding');
+  document.activeElement = makeEl('button');
+  vm.runInContext(handler, sandbox);
+  assert.strictEqual(document.activeElement, els['collocation-lemma'],
+    'focus must move to the new detail after replacing the activating button');
+}
 
 check('stats header shows 800 lemmas and the packed collocate-ref total', () => {
   assert.ok(out().includes(fmt(COLL.lemmaCount)), 'lemma count missing');
@@ -79,7 +96,8 @@ check('lemma list renders all 800 rows and preselects the first (kṛ)', () => {
   assert.strictEqual((out().match(/class="lemmarow/g) || []).length, 800,
     'expected 800 lemma rows');
   assert.ok(/class="lemmarow sel"/.test(out()), 'no selected row');
-  assert.ok(out().includes('>kṛ</span>'), 'first lemma kṛ missing');
+  assert.strictEqual(detailLemma(), 'kṛ', 'first lemma kṛ not shown in the detail');
+  assert.strictEqual(document.activeElement, null, 'initial render should not steal focus');
 });
 
 check('detail panel renders the selected lemma with POS-grouped collocates', () => {
@@ -109,13 +127,37 @@ check('diacritic-insensitive search narrows the list (asju → dakṣiṇa etc.)
 
 check('selectLemma navigates between lemmas; goBack returns', () => {
   sandbox.selectLemma(encodeURIComponent('dakṣiṇa'));
-  assert.ok(out().includes('>dakṣiṇa</span>'), 'dakṣiṇa detail missing');
+  assert.strictEqual(detailLemma(), 'dakṣiṇa', 'dakṣiṇa detail missing');
   const navTarget = (COLL.lemmas['dakṣiṇa'].nn.find(p => COLL.lemmas[p[0]]) || [])[0];
   assert.ok(navTarget, 'fixture assumption: dakṣiṇa has an in-top-800 noun collocate');
   sandbox.selectLemma(encodeURIComponent(navTarget));
-  assert.ok(out().includes('>' + navTarget + '</span>'), 'navigation to collocate failed');
+  assert.strictEqual(detailLemma(), navTarget, 'navigation to collocate failed');
   sandbox.goBack();
-  assert.ok(out().includes('>dakṣiṇa</span>'), 'goBack did not restore dakṣiṇa');
+  assert.strictEqual(detailLemma(), 'dakṣiṇa', 'goBack did not restore dakṣiṇa');
+});
+
+check('filtered lemmas and navigable collocates have native Tab/Enter/Space controls', () => {
+  sandbox.setSearch('gam');
+  const gam = els.lemmallist.innerHTML.match(/(<[^>]+>)<span class="lm">gam<\/span>/)?.[1];
+  assert.ok(gam, 'expected gam in the filtered list');
+  activateButton(gam);
+  assert.strictEqual(detailLemma(), 'gam');
+  assert.match(els.detail.innerHTML, /id="collocation-lemma" tabindex="-1"/);
+
+  const chip = els.detail.innerHTML.match(/(<[^>]+class="chip nav"[^>]*>)<b>([^<]+)<\/b>/);
+  assert.ok(chip, 'fixture assumption: gam has a navigable collocate');
+  assert.ok(els.detail.innerHTML.indexOf('id="collocation-lemma"') < chip.index,
+    'Tab from the focused heading should reach the collocate');
+  activateButton(chip[1]);
+  assert.strictEqual(detailLemma(), chip[2]);
+  assert.doesNotMatch(sandbox.chipHtml('__not_a_lemma__', 1, 1), /<button\b|\bonclick=|\btabindex=/,
+    'a collocate without a card must stay non-interactive');
+
+  document.activeElement = makeEl('button');
+  sandbox.goBack();
+  assert.strictEqual(detailLemma(), 'gam');
+  assert.strictEqual(document.activeElement, els['collocation-lemma']);
+  sandbox.setSearch('');
 });
 
 check('unknown lemma navigation is a no-op', () => {

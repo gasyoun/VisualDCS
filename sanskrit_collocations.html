@@ -49,7 +49,8 @@ code,.mono{font-family:"SF Mono",Menlo,Consolas,monospace;font-size:.9em}
 .lemmallist{border:1px solid var(--line);border-radius:8px;overflow:auto;
   max-height:560px;background:var(--panel)}
 .lemmarow{display:flex;align-items:baseline;gap:8px;padding:6px 10px;cursor:pointer;
-  border-bottom:1px solid var(--line);font-size:.92rem}
+  width:100%;text-align:left;background:transparent;color:inherit;font:inherit;font-size:.92rem;
+  border:0;border-bottom:1px solid var(--line)}
 .lemmarow:last-child{border-bottom:none}
 .lemmarow:hover{background:color-mix(in srgb,var(--blue) 8%,transparent)}
 .lemmarow.sel{background:color-mix(in srgb,var(--blue) 14%,transparent)}
@@ -58,7 +59,7 @@ code,.mono{font-family:"SF Mono",Menlo,Consolas,monospace;font-size:.9em}
 .lemmarow .ln{margin-left:auto;color:var(--muted);font-size:.78rem;font-variant-numeric:tabular-nums}
 
 .detailhead{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:6px}
-.detailhead .big{font-size:1.5rem;font-weight:700}
+.detailhead .big{margin:0;font-size:1.5rem;font-weight:700}
 .backbtn{padding:3px 10px;border-radius:6px;border:1px solid var(--line);
   background:var(--panel);color:var(--muted);cursor:pointer;font-size:.8rem}
 .backbtn[disabled]{opacity:.4;cursor:default}
@@ -67,7 +68,7 @@ code,.mono{font-family:"SF Mono",Menlo,Consolas,monospace;font-size:.9em}
   letter-spacing:.05em;color:var(--muted)}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{display:inline-flex;align-items:baseline;gap:6px;padding:4px 10px;border-radius:14px;
-  font-size:.88rem;border:1px solid var(--line);background:var(--panel)}
+  font:inherit;font-size:.88rem;color:inherit;border:1px solid var(--line);background:var(--panel)}
 .chip b{font-weight:600}
 .chip .w{font-size:.72rem;color:var(--muted);font-variant-numeric:tabular-nums}
 .chip.nav{cursor:pointer;border-color:color-mix(in srgb,var(--teal) 45%,var(--line))}
@@ -127,9 +128,9 @@ function renderList(){
     var k = keys[i], e = DATA.lemmas[k];
     if(state.pos!=='all' && e.pos!==state.pos) continue;
     if(q && stripDiacritics(k).indexOf(q)===-1) continue;
-    rows.push('<div class="lemmarow'+(state.sel===k?' sel':'')+'" onclick="selectLemma(\''+encodeURIComponent(k)+'\')">'
+    rows.push('<button type="button" class="lemmarow'+(state.sel===k?' sel':'')+'" onclick="selectLemma(\''+encodeURIComponent(k)+'\', true)">'
       +'<span class="lm">'+k+'</span><span class="lp">'+(e.pos)+'</span>'
-      +'<span class="ln">'+normText(e)+'</span></div>');
+      +'<span class="ln">'+normText(e)+'</span></button>');
   }
   el.innerHTML = rows.length ? rows.join('')
     : '<div style="padding:12px;color:var(--muted)">Ничего не найдено.</div>';
@@ -138,14 +139,15 @@ function renderList(){
 function chipHtml(name, weight, max){
   var nav = !!DATA.lemmas[name];
   var w = Math.max(2, Math.round(100*weight/(max||1)));
-  return '<span class="chip '+(nav?'nav':'dead')+'" '+(nav
-      ? 'title="перейти: есть в топ-800" onclick="selectLemma(\''+encodeURIComponent(name)+'\')"'
+  var tag = nav ? 'button' : 'span';
+  return '<'+tag+' class="chip '+(nav?'nav':'dead')+'" '+(nav
+      ? 'type="button" title="перейти: есть в топ-800" onclick="selectLemma(\''+encodeURIComponent(name)+'\', true)"'
       : 'title="нет в топ-800 — переход невозможен"')
     +'><b>'+name+'</b><span class="w">'+weight.toLocaleString('ru-RU')+'</span>'
-    +'<span class="track" style="display:block;width:'+w+'px"></span></span>';
+    +'<span class="track" style="display:block;width:'+w+'px"></span></'+tag+'>';
 }
 
-function renderDetail(){
+function renderDetail(focusHeading){
   var el = document.getElementById('detail');
   if(!el) return;
   if(!state.sel){ el.innerHTML = '<p class="err">Лемма не выбрана.</p>'; return; }
@@ -168,28 +170,31 @@ function renderDetail(){
   var back = '<button class="backbtn" id="backbtn" onclick="goBack()"'
     +(state.history.length?'':' disabled')+'>← назад</button>';
   el.innerHTML = '<div class="detailhead">'+back
-    +'<span class="big">'+state.sel+'</span>'
+    +'<h2 class="big" id="collocation-lemma" tabindex="-1">'+state.sel+'</h2>'
     +'<span class="lp" style="font-size:.75rem;color:var(--muted);text-transform:uppercase">'+e.pos+'</span>'
     +'<span style="color:var(--muted);font-size:.85rem">n = '+normText(e)
     +' · коллокатов: '+(e.v.length+e.nn.length+e.a.length+e.o.length)+'</span></div>'
     +(groups.length ? groups.join('') : '<p class="err">Коллокатов нет.</p>');
+  // The selected button is replaced on every navigation. Start the next Tab
+  // at the new heading, just before the new card's accessible collocates.
+  if(focusHeading) document.getElementById('collocation-lemma').focus();
 }
 
-function selectLemma(encoded){
+function selectLemma(encoded, focusHeading){
   var name = decodeURIComponent(encoded);
   if(!DATA.lemmas[name]) return;
   if(state.sel && state.sel!==name) state.history.push(state.sel);
   if(state.history.length>50) state.history.shift();
   state.sel = name;
   renderList();
-  renderDetail();
+  renderDetail(focusHeading);
 }
 
 function goBack(){
   if(!state.history.length) return;
   state.sel = state.history.pop();
   renderList();
-  renderDetail();
+  renderDetail(true);
 }
 
 function setPos(p){
