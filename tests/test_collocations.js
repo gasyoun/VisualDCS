@@ -160,6 +160,25 @@ check('filtered lemmas and navigable collocates have native Tab/Enter/Space cont
   sandbox.setSearch('');
 });
 
+check('visible outside-navigation label is limited to noninteractive collocates', () => {
+  const saved = sandbox.DATA;
+  try {
+    sandbox.DATA = { lemmas: { inside: {} } };
+    const inside = sandbox.chipHtml('inside', 5, 8);
+    const outside = sandbox.chipHtml('outside', 3, 8);
+    assert.match(inside, /^<button class="chip nav"/);
+    assert.match(inside, /onclick="selectLemma\(/);
+    assert.match(inside, /class="w">5<\/span>/);
+    assert.doesNotMatch(inside, /Вне навигационного списка/);
+    assert.match(outside, /^<span class="chip dead"/);
+    assert.doesNotMatch(outside, /<button\b|\bonclick=|\btabindex=/);
+    assert.match(outside, /class="w">3<\/span>/);
+    assert.match(outside, /<span class="nav-note">Вне навигационного списка<\/span>/);
+  } finally {
+    sandbox.DATA = saved;
+  }
+});
+
 check('unknown lemma navigation is a no-op', () => {
   const before = out();
   sandbox.selectLemma(encodeURIComponent('zzz-not-a-lemma'));

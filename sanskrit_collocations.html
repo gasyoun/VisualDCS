@@ -144,6 +144,7 @@ function chipHtml(name, weight, max){
       ? 'type="button" title="перейти: есть в топ-800" onclick="selectLemma(\''+encodeURIComponent(name)+'\', true)"'
       : 'title="нет в топ-800 — переход невозможен"')
     +'><b>'+name+'</b><span class="w">'+weight.toLocaleString('ru-RU')+'</span>'
+    +(nav ? '' : '<span class="nav-note">Вне навигационного списка</span>')
     +'<span class="track" style="display:block;width:'+w+'px"></span></'+tag+'>';
 }
 
