@@ -117,17 +117,18 @@ function renderResults(query){
 
   box.innerHTML = shown.map(form => {
     const [count, examples] = D.forms[form];
-    const exHtml = examples.map(ex => {
+    const renderedExamples = examples.map(ex => {
       const [citation, ...lines] = ex;
       const body = lines.map(l => highlight(l, form)).join('<br>');
       return `<div class="example">${body}<span class="src">${escapeHtml(citation)}</span></div>`;
-    }).join('');
+    });
     return `<div class="result">
       <div class="result-head">
         <span class="form-name">${highlight(form, query)}</span>
         <span class="count-badge">${count.toLocaleString()} употреблени${count===1?'е':(count<5?'я':'й')} в корпусе</span>
+        <span class="count-badge">Показано примеров: ${renderedExamples.length.toLocaleString()}</span>
       </div>
-      ${exHtml}
+      ${renderedExamples.join('')}
     </div>`;
   }).join('');
 }

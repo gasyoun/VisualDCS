@@ -112,5 +112,26 @@ check('clearing the query clears the results', () => {
   assert.strictEqual(out, '', 'results not cleared on empty query');
 });
 
+for (const examples of [[['fixture A', 'First text'], ['fixture B', 'Second text']], []]) {
+  check(`shows 12 corpus occurrences and ${examples.length} rendered examples separately`, () => {
+    const local = vm.createContext({
+      window: { CONC_DATA: { formCount: 1, forms: { agni: [12, examples] } } },
+      document,
+    });
+    vm.runInContext(scripts[0], local, { filename: 'sanskrit_concordance.html' });
+    els.q.value = 'agni';
+    local.onQuery();
+    const out = els.results.innerHTML;
+    assert.ok(out.includes('12 употреблений в корпусе'));
+    assert.strictEqual(els['meta-row'].textContent, '1 совпадение');
+    assert.strictEqual((out.match(/class="example"/g) || []).length, examples.length);
+    assert.ok(out.includes(`Показано примеров: ${examples.length}`));
+    if (examples.length) {
+      assert.ok(out.includes('fixture A') && out.includes('fixture B'));
+      assert.ok(out.indexOf('fixture A') < out.indexOf('fixture B'));
+    }
+  });
+}
+
 console.log(failures ? `\n${failures} check(s) FAILED` : '\nall checks passed');
 process.exit(failures ? 1 : 0);
