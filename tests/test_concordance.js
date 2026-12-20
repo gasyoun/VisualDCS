@@ -133,5 +133,26 @@ for (const examples of [[['fixture A', 'First text'], ['fixture B', 'Second text
   });
 }
 
+check('normalized search never marks unverified citation substrings', () => {
+  const forms = {
+    bala: [12, [['Source <A>', 'bala abalaka & <x>', 'second line']]],
+    'bāla': [18, [['Source <B>', 'bāla abālaka']]],
+  };
+  const local = vm.createContext({window: {CONC_DATA: {formCount: 2, forms}}, document});
+  vm.runInContext(scripts[0], local);
+  els.q.value = 'bala';
+  local.onQuery();
+  const out = els.results.innerHTML;
+  assert.strictEqual(els['meta-row'].textContent, '2 совпадения');
+  assert.match(out, /<span class="form-name">bāla<\/span>/);
+  assert.match(out, /<span class="form-name"><mark>bala<\/mark><\/span>/);
+  assert.ok(out.indexOf('Source &lt;B&gt;') < out.indexOf('Source &lt;A&gt;'));
+  assert.match(out, /class="example">bāla abālaka<span class="src">Source &lt;B&gt;/);
+  assert.match(out, /class="example">bala abalaka &amp; &lt;x&gt;<br>second line<span class="src">Source &lt;A&gt;/);
+  assert.match(out, /18 употреблений в корпусе/);
+  assert.match(out, /12 употреблений в корпусе/);
+  assert.strictEqual((out.match(/Показано примеров: 1/g) || []).length, 2);
+});
+
 console.log(failures ? `\n${failures} check(s) FAILED` : '\nall checks passed');
 process.exit(failures ? 1 : 0);

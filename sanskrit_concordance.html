@@ -36,7 +36,7 @@ mark{background:#fef3cd;border-radius:2px;padding:0 1px}
 
 <div style="font-size:10px;color:#999;margin-top:1.5rem;border-top:1px solid #eee;padding-top:8px">
   Данные: Oliver Hellwig, <a class="d" href="http://www.sanskrit-linguistics.org/dcs/index.php" target="_blank">Digital Corpus of Sanskrit</a> (raw dump, src/DCS-data-2021/7.txt).
-  Полностью офлайн: поиск и подсветка выполняются в браузере, без сервера и без сети.
+  Полностью офлайн: поиск и подсветка форм в заголовках выполняются в браузере, без сервера и без сети.
   &larr; <a class="d" href="sanskrit_index.html">Назад к карте инструментов</a>
 </div>
 
@@ -119,7 +119,8 @@ function renderResults(query){
     const [count, examples] = D.forms[form];
     const renderedExamples = examples.map(ex => {
       const [citation, ...lines] = ex;
-      const body = lines.map(l => highlight(l, form)).join('<br>');
+      // Examples have no verified token offsets. Highlight headings only.
+      const body = lines.map(escapeHtml).join('<br>');
       return `<div class="example">${body}<span class="src">${escapeHtml(citation)}</span></div>`;
     });
     return `<div class="result">
