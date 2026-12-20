@@ -179,6 +179,33 @@ check('visible outside-navigation label is limited to noninteractive collocates'
   }
 });
 
+check('the visible introduction explains the sentence count shown on collocates', () => {
+  const intro = html.match(/<p class="sub">([\s\S]*?)<\/p>/)?.[1].replace(/\s+/g, ' ');
+  assert.ok(intro, 'expected an introduction above the collocation widget');
+  assert.match(intro, /Число у коллоката показывает, в скольких предложениях корпуса встречаются обе леммы/);
+  assert.match(intro, /не обязательно стоят рядом или связаны синтаксически/);
+
+  const saved = sandbox.DATA;
+  const savedSelection = sandbox.state.sel;
+  const savedDetail = els.detail.innerHTML;
+  try {
+    sandbox.DATA = { lemmas: {
+      test_anchor: { n: 11, pos: 'noun', v: [], nn: [['test_pair', 3], ['test_other', 1]], a: [], o: [] },
+      test_pair: { n: 8, pos: 'noun', v: [], nn: [], a: [], o: [] },
+    } };
+    sandbox.state.sel = 'test_anchor';
+    sandbox.renderDetail();
+    const pairs = [...els.detail.innerHTML.matchAll(
+      /<b>(test_pair|test_other)<\/b><span class="w">(\d+)<\/span>/g
+    )].map(([, lemma, count]) => [lemma, Number(count)]);
+    assert.deepStrictEqual(pairs, [['test_pair', 3], ['test_other', 1]]);
+  } finally {
+    sandbox.DATA = saved;
+    sandbox.state.sel = savedSelection;
+    els.detail.innerHTML = savedDetail;
+  }
+});
+
 check('unknown lemma navigation is a no-op', () => {
   const before = out();
   sandbox.selectLemma(encodeURIComponent('zzz-not-a-lemma'));
