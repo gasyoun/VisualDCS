@@ -53,7 +53,10 @@ table.grid th{background:var(--panel);font-size:.85rem;padding:8px 6px;font-weig
 table.grid th.case{text-align:left;padding-left:10px;white-space:nowrap}
 td.cell{cursor:pointer;position:relative;height:62px;min-width:120px}
 td.cell:hover{outline:2px solid var(--blue);outline-offset:-2px}
-td.cell[aria-selected="true"]{outline:3px solid var(--red);outline-offset:-3px}
+td.cell[data-selected="true"]{outline:3px solid var(--red);outline-offset:-3px}
+td.cell .cell-action{display:block;width:100%;min-height:62px;padding:0;border:0;
+  background:transparent;color:inherit;font:inherit;text-align:inherit;cursor:inherit}
+td.cell .cell-action:focus-visible{outline:2px solid currentColor;outline-offset:-5px}
 td.cell .n{display:block;font-size:.95rem;font-weight:600}
 td.cell .e{display:block;font-size:.85rem;opacity:.85}
 td.zero{background:transparent;color:var(--muted);cursor:default}
@@ -232,10 +235,13 @@ footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);
         if(!cd){ h.push('<td class="zero">—</td>'); return; }
         var share = cd.n/gd.n;
         var top = cd.endings.length ? cd.endings[0][1] : (cd.forms.length ? cd.forms[0][1] : '');
-        h.push('<td class="cell" data-cell="'+key+'" aria-selected="'+(state.cell===key)+'"'+
+        var selected = state.cell === key;
+        var label = CASE_RU[cs]+' · '+NUM_RU[nu]+' — '+fmt(cd.n)+' токенов'+(top?' · '+top:'');
+        h.push('<td class="cell" data-cell="'+key+'" data-selected="'+selected+'"'+
           ' style="background:'+ramp(share/Math.max(maxShare,1e-9))+';color:'+fg(share/Math.max(maxShare,1e-9))+'"'+
           ' title="'+key+' — '+fmt(cd.n)+' токенов ('+pct(cd.n,gd.n)+')">'+
-          '<span class="n">'+fmt(cd.n)+'</span><span class="e">'+esc(top)+'</span></td>');
+          '<button type="button" class="cell-action" aria-controls="detail" aria-pressed="'+selected+'" aria-label="'+esc(label)+'">'+
+          '<span class="n">'+fmt(cd.n)+'</span><span class="e">'+esc(top)+'</span></button></td>');
       });
       h.push('</tr>');
     });
@@ -382,7 +388,10 @@ footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);
         var c = D.classes[state.cls];
         document.getElementById('detail').innerHTML = detailHTML(c, c.genders[state.gen]);
         Array.prototype.forEach.call(document.querySelectorAll('td.cell'), function(o){
-          o.setAttribute('aria-selected', o === td); });
+          var selected = o === td;
+          o.setAttribute('data-selected', selected);
+          o.querySelector('.cell-action').setAttribute('aria-pressed', selected);
+        });
         document.getElementById('detail').scrollIntoView({behavior:'smooth', block:'nearest'});
       });
     });
